@@ -21,7 +21,7 @@ All members of the archetype are DARK Attribute, and are of varying Types:
 ### Monsters
 | Image | Name | Card Type/Subtype | Role/Purpose |
 | --- | --- | --- | --- |
-| <img src="https://github.com/xMiraiMeteor/scarlet-embodiment/blob/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871952.png" width="150"> | Hong Meiling the Scarlet Gatekeeper | Effect Monster | Starter<br/>Searcher<br/>Replacement destruction |
+| <img src="https://github.com/xMiraiMeteor/scarlet-embodiment/blob/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871952.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Hong-Meiling-the-Scarlet-Gatekeeper">Hong Meiling the Scarlet Gatekeeper</a> | Effect Monster | Starter<br/>Searcher<br/>Replacement destruction |
 | <img src="https://github.com/xMiraiMeteor/scarlet-embodiment/blob/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/52362024.png" width="150"> | Koakuma the Scarlet Assistant | Tuner Effect Monster | Extra Special Summon<br/>Synchro Material<br/>Recovery |
 | <img src="https://github.com/xMiraiMeteor/scarlet-embodiment/blob/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/11091144.png" width="150"> | Remilia the Scarlet Devil | Effect Monster | Spell/Trap placer<br/>Field presence<br/>Specific searcher |
 | <img src="https://github.com/xMiraiMeteor/scarlet-embodiment/blob/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/89155913.png" width="150"> | Flandre the Scarlet Devil's Sister | Effect Monster | Field presence<br/>Mutual destruction |
