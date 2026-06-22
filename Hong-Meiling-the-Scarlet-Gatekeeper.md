@@ -1,8 +1,8 @@
 ## General Information
 ### Card details
-
-<img width="300" align="left" src="https://github.com/xMiraiMeteor/scarlet-embodiment/blob/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871952.png">
 <div>
+<img width="300" align="left" src="https://github.com/xMiraiMeteor/scarlet-embodiment/blob/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871952.png">
+
 <b>Hong Meiling the Scarlet Gatekeeper
 
 | Details |  |
