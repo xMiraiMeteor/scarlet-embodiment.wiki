@@ -1,12 +1,10 @@
 ## General Information
 ### Card details
-<div>
-<p>
+
 <img width="300" align="left" src="https://github.com/xMiraiMeteor/scarlet-embodiment/blob/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871952.png">
-</p>
-</div>
-<div>
-<b>Hong Meiling the Scarlet Gatekeeper
+
+<b><u>Hong Meiling the Scarlet Gatekeeper</u></b><br/>
+<b>Japanese:</b> スカーレット<ruby>門<rt>もん</rt></ruby><ruby>番<rt>ばん</rt></ruby><ruby>紅<rt>ホン</rt></ruby><ruby>美<rt>メイ</rt></ruby><ruby>鈴<rt>リン</rt></ruby>
 
 | Details |  |
 | --- | --- |
@@ -18,9 +16,7 @@
 | <a href="https://yugipedia.com/wiki/Password">Password</a> | 87871952 |
 | Effect types | <a href="https://yugipedia.com/wiki/Continuous_Effect">Continuous</a>, <a href="https://yugipedia.com/wiki/Condition">Conndition</a>, <a href="https://yugipedia.com/wiki/Ignition_Effect">Ignition</a>, <a href="https://yugipedia.com/wiki/Unclassified_effect">Unclassified</a>|
 
-</div>
-
-<br/><br/><br/><br/>
+<br/><br/>
 
 <details>
 
