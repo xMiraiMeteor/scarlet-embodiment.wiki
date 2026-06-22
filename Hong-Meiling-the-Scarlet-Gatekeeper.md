@@ -2,7 +2,7 @@
 ### Card details
 
 <img width="300" align="left" src="https://github.com/xMiraiMeteor/scarlet-embodiment/blob/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871952.png">
-
+<div>
 <b>Hong Meiling the Scarlet Gatekeeper
 
 | Details |  |
@@ -15,7 +15,9 @@
 | <a href="https://yugipedia.com/wiki/Password">Password</a> | 87871952 |
 | Effect types | <a href="https://yugipedia.com/wiki/Continuous_Effect">Continuous</a>, <a href="https://yugipedia.com/wiki/Condition">Conndition</a>, <a href="https://yugipedia.com/wiki/Ignition_Effect">Ignition</a>, <a href="https://yugipedia.com/wiki/Unclassified_effect">Unclassified</a>|
 
-<br/><br/><br/>
+</div>
+
+<br/><br/><br/><br/>
 
 <details>
 
