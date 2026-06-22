@@ -4,6 +4,8 @@
 <p>
 <img width="300" align="left" src="https://github.com/xMiraiMeteor/scarlet-embodiment/blob/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871952.png">
 </p>
+</div>
+<div>
 <b>Hong Meiling the Scarlet Gatekeeper
 
 | Details |  |
