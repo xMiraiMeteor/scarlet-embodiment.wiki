@@ -11,7 +11,7 @@
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Type">Types</a</th><td><a href="https://yugipedia.com/wiki/Warrior">Warrior</a> / <a href="https://yugipedia.com/wiki/Effect_Monster">Effect</a></td></tr>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Level">Level</a></th><td>4 <img src="https://ms.yugipedia.com//e/e3/CG_Star.svg" width="18"><img src="https://ms.yugipedia.com//e/e3/CG_Star.svg" width="18"><img src="https://ms.yugipedia.com//e/e3/CG_Star.svg" width="18"><img src="https://ms.yugipedia.com//e/e3/CG_Star.svg" width="18"></td></tr>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/ATK">ATK</a> / <a href="https://yugipedia.com/wiki/DEF">DEF</a></th><td>2000 / 600</td></tr>
-<tr><th align="left"><a href="https://yugipedia.com/wiki/Password">Password</a></th><td>87871952 </td></tr>
+<tr><th align="left"><a href="https://yugipedia.com/wiki/Password">Password</a></th><td>87871952</td></tr>
 <tr><th align="left">Effect types</th><td><a href="https://yugipedia.com/wiki/Continuous_Effect">Continuous</a>, <a href="https://yugipedia.com/wiki/Condition">Conndition</a>, <a href="https://yugipedia.com/wiki/Ignition_Effect">Ignition</a>, <a href="https://yugipedia.com/wiki/Unclassified_effect">Unclassified</a></td></tr>
 </tbody>
 </table>
