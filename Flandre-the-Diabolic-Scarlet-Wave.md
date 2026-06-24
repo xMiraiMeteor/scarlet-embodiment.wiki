@@ -2,8 +2,8 @@
 ### Card details
 <p align="center"><b><u>Flandre the Diabolic Scarlet Wave</u></b><br/>
 <b>Japanese:</b> <ruby>恐<rt>おそ</rt></ruby>ろしいのスカーレット<ruby>波動<rt>はどう</rt></ruby>フランドール &middot; <b>Base:</b> 恐ろしいのスカーレット波動フランドール &middot; <b>Kana:</b> おそろしいのスカーレットはどうフランドール <b>Romaji:</b> Osoroshī no Sukāretto Hadō Furandōru &middot; <b>Translated:</b> Diabolic Scarlet Wave Flandre</p>
-<div><img width="300" align="left" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/28071816.png">
-</div>
+<p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/28071816.png">
+<img width="300" src="https://i.imgur.com/8x7lSX0.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
