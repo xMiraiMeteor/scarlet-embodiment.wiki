@@ -2,8 +2,8 @@
 ### Card details
 <p align="center"><b><u>Hong Meiling the Scarlet Gatekeeper</u></b><br/>
 <b>Japanese:</b> スカーレット<ruby>門<rt>もん</rt></ruby><ruby>番<rt>ばん</rt></ruby><ruby>紅<rt>ホン</rt></ruby><ruby>美<rt>メイ</rt></ruby><ruby>鈴<rt>リン</rt></ruby> &middot; <b>Base:</b> スカーレット門番紅美鈴 &middot; <b>Kana:</b> スカーレットもんばんホンメイリン &middot; <b>Romaji:</b> Sukāretto Monban Hon Meirin &middot; <b>Translated:</b> Scarlet Gatekeeper Hong Meiling</p>
-<div><img width="300" align="left" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871952.png">
-</div>
+<p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871952.png">
+<img width="300" src="https://i.imgur.com/Hctpso8.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
