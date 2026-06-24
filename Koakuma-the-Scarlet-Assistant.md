@@ -17,7 +17,7 @@
 </table>
 
 ### Card effect
-> <p>If you control a "Scarlet" monster other than "Koakuma the Scarlet Assistant", you can Special Summon this card (from your hand). You can only Special Summon "Koakuma the Scarlet Assistant" once per turn this way. If this card is banished: You can target 1 "Scarlet" Spell/Trap in your GY or banishment; place it on the bottom of the Deck, then draw 1 card. You can only use this effect of "Koakuma the Scarlet Assistant" once per turn.</p>
+> If you control a "Scarlet" monster other than "Koakuma the Scarlet Assistant", you can Special Summon this card (from your hand). You can only Special Summon "Koakuma the Scarlet Assistant" once per turn this way. If this card is banished: You can target 1 "Scarlet" Spell/Trap in your GY or banishment; place it on the bottom of the Deck, then draw 1 card. You can only use this effect of "Koakuma the Scarlet Assistant" once per turn.
 
 ### Alternate Artworks
 <details>
