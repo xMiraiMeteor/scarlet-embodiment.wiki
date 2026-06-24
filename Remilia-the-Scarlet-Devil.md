@@ -17,7 +17,7 @@
 </table>
 
 ### Card effect
-> <p>Cannot be destroyed by monster effects. You can only use each of the following effects of "Remilia the Scarlet Devil" once per turn. If this card is Special Summoned, or if this card is destroyed by card effect: You can place 1 "Embodiment of Scarlet Devil" from your hand, Deck, or GY, face-up in your Spell & Trap Zone. You can banish 2 DARK monsters from your GY, except "Remilia the Scarlet Devil"; add 1 "Flandre the Scarlet Devil's Sister" or 1 card that mentions it from your Deck to your hand, except "Remilia the Scarlet Devil".</p>
+> Cannot be destroyed by monster effects. You can only use each of the following effects of "Remilia the Scarlet Devil" once per turn. If this card is Special Summoned, or if this card is destroyed by card effect: You can place 1 "Embodiment of Scarlet Devil" from your hand, Deck, or GY, face-up in your Spell & Trap Zone. You can banish 2 DARK monsters from your GY, except "Remilia the Scarlet Devil"; add 1 "Flandre the Scarlet Devil's Sister" or 1 card that mentions it from your Deck to your hand, except "Remilia the Scarlet Devil".
 
 ### Alternate Artworks
 <details>
