@@ -2,8 +2,8 @@
 ### Card details
 <p align="center"><b><u>Remilia the Scarlet Devil</u></b><br/>
 <b>Japanese:</b> スカーレットデビルレミリア &middot; <b>Romaji:</b> Sukāretto Debiru Remiria &middot; <b>Translated:</b> Scarlet Devil Remilia</p>
-<div><img width="300" align="left" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/11091144.png">
-</div>
+<p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/11091144.png">
+<img width="300" src="https://i.imgur.com/RZMXTMF.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
