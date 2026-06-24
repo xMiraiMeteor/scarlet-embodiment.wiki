@@ -17,15 +17,15 @@
 </table>
 
 ### Card effect
-> <p>Cannot attack directly. You can only use each of the following effects of "Hong Meiling the Scarlet Gatekeeper" once per turn. During your Main Phase: You can add 1 "Scarlet" monster from your Deck to your hand, except "Hong Meiling the Scarlet Gatekeeper". If a "Scarlet" monster(s) you control would be destroyed by battle or card effect, you can banish this card from your GY instead.</p>
+> Cannot attack directly. You can only use each of the following effects of "Hong Meiling the Scarlet Gatekeeper" once per turn. During your Main Phase: You can add 1 "Scarlet" monster from your Deck to your hand, except "Hong Meiling the Scarlet Gatekeeper". If a "Scarlet" monster(s) you control would be destroyed by battle or card effect, you can banish this card from your GY instead.
 
 ### Alternate Artworks
 <details>
 <summary>Click to show</summary>
-<p><img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871953.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871953.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871954.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871955.png">
-<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871956.png"></p>
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871956.png">
 </details>
 
 ### Effect search categories
