@@ -97,7 +97,7 @@ end
 
 </details>
 <details>
-<summary>YGOPro</summary>
+<summary>YGOPro/MDPro3</summary>
 
 ```lua
 --Koakuma the Scarlet Assistant
