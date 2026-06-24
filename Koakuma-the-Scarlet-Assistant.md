@@ -2,8 +2,8 @@
 ### Card details
 <p align="center"><b><u>Koakuma the Scarlet Assistant</u></b><br/>
 <b>Japanese:</b> スカーレットアシスタント<ruby>小<rt>こ</rt></ruby><ruby>悪魔<rt>あくま</rt></ruby> &middot; <b>Base:</b> スカーレットアシスタント小悪魔 &middot; <b>Kana:</b> スカーレットアシスタントこあくま &middot; <b>Romaji:</b> Sukāretto Ashisutanto Koakuma &middot; <b>Translated:</b> Scarlet Assistant Little Demon</p>
-<div><img width="300" align="left" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/52362024.png">
-</div>
+<p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/52362024.png">
+<img width="300" src="https://i.imgur.com/X87gJ7C.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
