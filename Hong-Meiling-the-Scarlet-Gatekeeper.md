@@ -106,7 +106,7 @@ end
 
 </details>
 <details>
-<summary>YGOPro</summary>
+<summary>YGOPro/MDPro3</summary>
 
 ```lua
 --Hong Meiling the Scarlet Gatekeeper
