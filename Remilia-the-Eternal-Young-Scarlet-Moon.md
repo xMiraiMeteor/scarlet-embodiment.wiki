@@ -1,7 +1,9 @@
 ## General Information
 ### Card details
-<p align="center"><b><u>Remilia the Eternal Young Scarlet Moon</u></b></p>
+<p align="center"><b><u>Remilia the Eternal Young Scarlet Moon</u></b><br/>
+<b>Japanese:</b> <ruby>永<rt>えい</rt></ruby><ruby>遠<rt>えん</rt></ruby>のスカーレット<ruby>幼<rt>おさな</rt></ruby>き月レミリア &middot; <b>Base:</b> 永遠のスカーレット幼き月レミリア &middot; <b>Kana:</b> えいえんのスカーレットおさなき月レミリア &middot; <b>Romaji:</b> Eien no Sukāretto Osanaki Tsuki Remiria &middot; <b>Translated:</b> Eternal Scarlet Young Moon Remilia</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/19053430.png">
+<img width="300" src="https://i.imgur.com/9JaFP0t.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -33,6 +35,7 @@ Must be either Fusion Summoned, or Special Summoned (from your Extra Deck) durin
 
 ```lua
 --Remilia the Eternal Young Scarlet Moon
+--永遠のスカーレット幼き月レミリア
 local s,id=GetID()
 function s.initial_effect(c)
 	c:EnableReviveLimit()
@@ -155,6 +158,7 @@ end
 
 ```lua
 --Remilia the Eternal Young Scarlet Moon
+--永遠のスカーレット幼き月レミリア
 local s,id,o=GetID()
 function s.initial_effect(c)
 	aux.AddCodeList(c,11091144) --"Remilia the Scarlet Devil"
