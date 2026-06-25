@@ -2,7 +2,7 @@
 ### Card details
 <p align="center"><b><u>The Scarlet Devil Sisters</u></b><br/>
 <b>Japanese:</b> スカーレット・デビル・シスターズ &middot; <b>Romaji:</b> Sukāretto Debiru Shisutāzu &middot; <b>Translated:</b> Scarlet Devil Sisters</p>
-<p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/42042191.png">
+<p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/42042191.png">
 <img width="300" src="https://i.imgur.com/STioinw.png"></p>
 <table align="center">
 <tbody>
@@ -264,5 +264,5 @@ end
 ## Miscellaneous
 ### Artwork sources
 - Standard artwork: [https://danbooru.donmai.us/posts/3363675]()
-- Alternate Artwork 1: [https://danbooru.donmai.us/posts/10152043]()
-- Alternate Artwork 2: [https://www.pixiv.net/en/artworks/139807608]()
+- Alternate artwork 1: [https://danbooru.donmai.us/posts/10152043]()
+- Alternate artwork 2: [https://www.pixiv.net/en/artworks/139807608]()
