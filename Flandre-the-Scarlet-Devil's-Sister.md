@@ -2,7 +2,7 @@
 ### Card details
 <p align="center"><b><u>Flandre the Scarlet Devil's Sister</u></b><br/>
 <b>Japanese:</b> スカーレットデビルの<ruby>妹<rt>いもうと</rt></ruby>フランドール &middot; <b>Base:</b> スカーレットデビルの妹フランドール &middot; <b>Kana:</b> スカーレットデビルのいもうとフランドール &middot; <b>Romaji:</b> Sukāretto Debiru no Imōto Furandōru &middot; <b>Translated:</b> Scarlet Devil's Younger Sister Flandre</p>
-<p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/89155913.png">
+<p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/89155913.png">
 <img width="300" src="https://i.imgur.com/NDLwI1W.png"></p>
 <table align="center">
 <tbody>
@@ -253,13 +253,13 @@ end
 ## Miscellaneous
 ### Artwork sources
 - Standard artwork: [https://danbooru.donmai.us/posts/3621136]()
-- Alternate Artwork 1: [https://www.pixiv.net/en/artworks/145090540]()
-- Alternate Artwork 2: [https://danbooru.donmai.us/posts/2479447]()
-- Alternate Artwork 3: [https://www.pixiv.net/en/artworks/68446863]()
-- Alternate Artwork 4, including the Extended Art variant: [From: Hakurei Frontier Spell Strive](https://danbooru.donmai.us/posts/8860344)
-- Alternate Artwork 5, including the Extended Art variant: [From the game: Touhou Lost Word](https://imgur.com/a/r4pGbE7)
-- Alternate Artwork 6: [https://danbooru.donmai.us/posts/7027493]()
-- Alternate Artwork 7: [https://danbooru.donmai.us/posts/9860370]()
+- Alternate artwork 1: [https://www.pixiv.net/en/artworks/145090540]()
+- Alternate artwork 2: [https://danbooru.donmai.us/posts/2479447]()
+- Alternate artwork 3: [https://www.pixiv.net/en/artworks/68446863]()
+- Alternate artwork 4, including the Extended Art variant: [From: Hakurei Frontier Spell Strive](https://danbooru.donmai.us/posts/8860344)
+- Alternate artwork 5, including the Extended Art variant: [From the game: Touhou Lost Word](https://imgur.com/a/r4pGbE7)
+- Alternate artwork 6: [https://danbooru.donmai.us/posts/7027493]()
+- Alternate artwork 7: [https://danbooru.donmai.us/posts/9860370]()
 
 ### Original version
 <img width="300" src="https://i.imgur.com/mYLYB42.png">
