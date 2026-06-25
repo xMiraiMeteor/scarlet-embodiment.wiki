@@ -2,7 +2,7 @@
 ### Card details
 <p align="center"><b><u>Remilia the Eternal Young Scarlet Moon</u></b><br/>
 <b>Japanese:</b> <ruby>永<rt>えい</rt></ruby><ruby>遠<rt>えん</rt></ruby>のスカーレット<ruby>幼<rt>おさな</rt></ruby>き月レミリア &middot; <b>Base:</b> 永遠のスカーレット幼き月レミリア &middot; <b>Kana:</b> えいえんのスカーレットおさなき月レミリア &middot; <b>Romaji:</b> Eien no Sukāretto Osanaki Tsuki Remiria &middot; <b>Translated:</b> Eternal Scarlet Young Moon Remilia</p>
-<p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/19053430.png">
+<p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19053430.png">
 <img width="300" src="https://i.imgur.com/9JaFP0t.png"></p>
 <table align="center">
 <tbody>
@@ -281,7 +281,7 @@ end
 ## Miscellaneous
 ### Artwork sources
 - Standard artwork: [https://www.pixiv.net/en/artworks/108439202]()
-- Alternate Artwork 1, including the Extended Art variant: [From: Touhou Gensou Eclipse](https://danbooru.donmai.us/posts/9217942)
+- Alternate artwork 1, including the Extended Art variant: [From: Touhou Gensou Eclipse](https://danbooru.donmai.us/posts/9217942)
 
 ### Original version
 <img width="300" src="https://i.imgur.com/c3euTPr.png">
