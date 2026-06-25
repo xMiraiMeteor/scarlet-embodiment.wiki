@@ -2,7 +2,7 @@
 ### Card details
 <p align="center"><b><u>Koakuma the Scarlet Assistant</u></b><br/>
 <b>Japanese:</b> スカーレットアシスタント<ruby>小<rt>こ</rt></ruby><ruby>悪魔<rt>あくま</rt></ruby> &middot; <b>Base:</b> スカーレットアシスタント小悪魔 &middot; <b>Kana:</b> スカーレットアシスタントこあくま &middot; <b>Romaji:</b> Sukāretto Ashisutanto Koakuma &middot; <b>Translated:</b> Scarlet Assistant Little Demon</p>
-<p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/52362024.png">
+<p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/52362024.png">
 <img width="300" src="https://i.imgur.com/X87gJ7C.png"></p>
 <table align="center">
 <tbody>
@@ -165,8 +165,8 @@ end
 ### Artwork sources
 - Standard artwork: [https://www.bilibili.com/h5/mall/digital-card/home?-Abrowser=live&act_id=105435
 ]()
-- Alternate Artwork 1, including the Extended Art variant: [From the game: Touhou Lost Word](https://imgur.com/a/r4pGbE7)
-- Alternate Artwork 2: [https://x.com/i/status/1736295166443737372]()
+- Alternate artwork 1, including the Extended Art variant: [From the game: Touhou Lost Word](https://imgur.com/a/r4pGbE7)
+- Alternate artwork 2: [https://x.com/i/status/1736295166443737372]()
 
 ### Original version
 <img width="300" src="https://i.imgur.com/IyDotef.png">
