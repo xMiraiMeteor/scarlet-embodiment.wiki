@@ -2,8 +2,8 @@
 ### Card details
 <p align="center"><b><u>Remilia the Scarlet Devil</u></b><br/>
 <b>Japanese:</b> スカーレットデビルレミリア &middot; <b>Romaji:</b> Sukāretto Debiru Remiria &middot; <b>Translated:</b> Scarlet Devil Remilia</p>
-<p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/11091144.png">
-<img width="300" src="https://i.imgur.com/RZMXTMF.png"></p>
+<p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091144.png">
+<img width="300" src="https://i.imgur.com/dyPbxEg.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -225,13 +225,13 @@ end
 
 ## Miscellaneous
 ### Artwork sources
-- Standard artwork: [https://x.com/tomura_amane/status/2023319466747236669]()
-- Alternate Artwork 1: [https://www.pixiv.net/en/artworks/142118971]()
-- Alternate Artwork 2: [https://www.pixiv.net/en/artworks/97057867]()
-- Alternate Artwork 3, including the Extended Art variant: [From: Hakurei Frontier Spell Strive](https://danbooru.donmai.us/posts/8860336)
-- Alternate Artwork 4, including the Extended Art variant: [From the game: Touhou Lost Word](https://imgur.com/a/r4pGbE7)
-- Alternate Artwork 5: [https://danbooru.donmai.us/posts/7027498]()
-- Alternate Artwork 6: [https://danbooru.donmai.us/posts/9860368]()
+- Standard artwork: [https://www.pixiv.net/en/artworks/146442482]()
+- Alternate artwork 1: [https://www.pixiv.net/en/artworks/142118971]()
+- Alternate artwork 2: [https://www.pixiv.net/en/artworks/97057867]()
+- Alternate artwork 3, including the Extended Art variant: [From: Hakurei Frontier Spell Strive](https://danbooru.donmai.us/posts/8860336)
+- Alternate artwork 4, including the Extended Art variant: [From the game: Touhou Lost Word](https://imgur.com/a/r4pGbE7)
+- Alternate artwork 5: [https://danbooru.donmai.us/posts/7027498]()
+- Alternate artwork 6: [https://danbooru.donmai.us/posts/9860368]()
 
 ### Original version
 <img width="300" src="https://i.imgur.com/Jt4sz9k.png">
