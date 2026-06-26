@@ -3,7 +3,7 @@
 <p align="center"><b><u>Scarlet Gathering</u></b><br/>
 <b>Japanese:</b> スカーレット・ギャザリング &middot; <b>Romaji:</b> Sukāretto Gyazaringu &middot; <b>Translated:</b> Scarlet Gathering</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/95427570.png">
-<img width="300" src="https://i.imgur.com/a1D6tto.png"></p>
+<img width="300" src="https://i.imgur.com/punvDbt.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
