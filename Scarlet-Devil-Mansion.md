@@ -14,7 +14,18 @@
 </table>
 
 ### Card effect
+<details open>
+<summary>English</summary>
+
 > When this card is activated: You can Set 1 "Scarlet" Quick-Play Spell from your GY or banishment. "Scarlet" monsters you control gain 600 ATK/DEF during any turn in which you opponent has activated a Spell/Trap Card or effect. If this face-up card in the Field Zone sent to the GY or banished: You can target 1 DARK monster in your GY or banishment; Special Summon it, ignoring its Summoning conditions. You can only use this effect of "Scarlet Devil Mansion" once per turn. You can only activate 1 "Scarlet Devil Mansion" per turn.
+
+</details>
+<details>
+<summary>Japanese</summary>
+
+>このカード名はルール上「スカーレット」カードとしても扱う。このカード名のカードは１ターンに１枚しか発動できない、このカード名の③の効果はそれぞれ１ターンに１度しか使用できない。①：このカードの発動時の効果処理として、墓地・除外状態から「スカーレット」速攻魔法カード１枚を自分フィールドにセットできる。②：相手が魔法・罠カードの効果を発動したターン、自分フィールドの「スカーレット」モンスターの攻撃力・守備力は６００アップする。③：フィールドゾーンの表側表示のこのカードが、墓地へ送られた場合または除外された場合に発動する、自分の墓地・除外状態の闇属性モンスター１体を対象として発動できる。そのモンスターを召喚条件を無視して特殊召喚する。
+
+</details>
 
 ### Effect search categories
 - Change ATK/DEF &middot; Special Summon
