@@ -17,7 +17,18 @@
 </table>
 
 ### Card effect
+<details open>
+<summary>English</summary>
+
 > Cannot attack directly. You can only use each of the following effects of "Hong Meiling the Scarlet Gatekeeper" once per turn. During your Main Phase: You can add 1 "Scarlet" monster from your Deck to your hand, except "Hong Meiling the Scarlet Gatekeeper". If a "Scarlet" monster(s) you control would be destroyed by battle or card effect, you can banish this card from your GY instead.
+
+</details>
+<details>
+<summary>Japanese</summary>
+
+>このカード名の②③の効果はそれぞれ１ターンに１度しか使用できない。①：このカードは直接攻撃できない。②：自分メインフェイズに発動できる。デッキから「スカーレット{門|もん}{番|ばん}{紅|ホン}{美|メイ}{鈴|リン}」以外の「スカーレット」モンスター１体を手札に加える。③：自分フィールドの「スカーレット」モンスターが戦闘・効果で破壊される場合、代わりに墓地のこのカードを除外できる。
+
+</details>
 
 ### Alternate Artworks
 <details>
