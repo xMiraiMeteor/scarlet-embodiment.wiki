@@ -17,7 +17,18 @@
 </table>
 
 ### Card effect
+<details open>
+<summary>English</summary>
+
 > Cannot be destroyed by monster effects. You can only use each of the following effects of "Remilia the Scarlet Devil" once per turn. If this card is Special Summoned, or if this card is destroyed by card effect: You can place 1 "Embodiment of Scarlet Devil" from your hand, Deck, or GY, face-up in your Spell & Trap Zone. You can banish 2 DARK monsters from your GY, except "Remilia the Scarlet Devil"; add 1 "Flandre the Scarlet Devil's Sister" or 1 card that mentions it from your Deck to your hand, except "Remilia the Scarlet Devil".
+
+</details>
+<details>
+<summary>Japanese</summary>
+
+> このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：手札・フィールドのこのカードを墓地へ送って発動できる。自分の手札・デッキ・墓地から「Embodiment of Scarlet Devil」１枚を自分の魔法＆罠ゾーンに表側表示で置く。②：自分の墓地の「スカーレット悪魔レミリア」を除く、闇属性モンスター２体を除外して発動できる。「スカーレット悪魔レミリア」以外の「スカーレット悪魔の妹フランドール」１体またはそのカード名が記されたカード１枚をデッキから手札に加える。③：このカードはモンスターゾーンに存在する限り、モンスターの効果では破壊されない。
+
+</details>
 
 ### Alternate Artworks
 <details>
