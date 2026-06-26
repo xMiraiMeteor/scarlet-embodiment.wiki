@@ -14,7 +14,18 @@
 </table>
 
 ### Card effect
+<details open>
+<summary>English</summary>
+
 > Send 1 "Scarlet" Spell/Trap from your hand or Deck to the GY, except "Scarlet Gathering"; Special Summon 1 non-Zombie "Scarlet" monster from your Deck, also for the rest of this turn after this card resolves, you cannot Special Summon from the Extra Deck, except DARK monsters. If this card is in your GY, except the turn it was sent there: You can banish it, then target 1 "Scarlet" monster in your GY or banishment; add it to your hand. You can only use each effect of "Scarlet Gathering" once per turn.
+
+</details>
+<details>
+<summary>Japanese</summary>
+
+> このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：「スカーレト・ギャザリング」を除く、手札・デッキから「スカーレット」魔法・罠カード１体を墓地へ送り。デッキからアンデット族以外の「スカーレット」モンスター１体を特殊召喚する。このカードの発動後、ターン終了時まで自分は闇属性モンスターしかＥＸデッキから特殊召喚できない。②：このターンに墓地へ送られていないこのカードを墓地から除外し、自分の墓地・除外状態の「スカーレット」モンスター１体を対象として発動できる。そのカードを手札に加える。
+
+</details>
 
 ### Effect search categories
 - Send to Hand &middot; Special Summon
