@@ -3,7 +3,7 @@
 <p align="center"><b><u>Scarlet Devil Mansion</u></b><br/>
 <b>Japanese:</b> <ruby>紅<rt>こう</rt></ruby><ruby>魔<rt>ま</rt></ruby><ruby>館<rt>かん</rt></ruby> &middot; <b>Base:</b> 紅魔館 &middot; <b>Kana:</b> こうまかん <b>Romaji:</b> Koumakan &middot; <b>Translated:</b> Scarlet Devil Mansion</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/74647294.png">
-<img width="300" src="https://i.imgur.com/hjKgru2.png"></p>
+<img width="300" src="https://i.imgur.com/F55qKPy.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
