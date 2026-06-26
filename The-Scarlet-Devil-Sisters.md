@@ -17,8 +17,21 @@
 </table>
 
 ### Card effect
+<details open>
+<summary>English</summary>
+
 > "Remilia the Scarlet Devil" or "Flandre the Scarlet Devil's Sister" + 2 DARK monsters
 Must first be Fusion Summoned. While you control this Fusion Summoned card, any monster sent from the hand or field to the GY is banished instead. You can only use each of the following effects of "The Scarlet Devil Sisters" once per turn. If this card is Fusion Summoned using "Flandre the Scarlet Devil's Sister" as material: You can destroy all monsters your opponent controls. If this card is sent from the field to the GY: You can target up to 2 "Scarlet" monsters in your GY and/or banishment, except "The Scarlet Devil Sisters"; Special Summon them.
+
+</details>
+<details>
+<summary>Japanese</summary>
+
+> 「スカーレット悪魔レミリア」 か 「スカーレット悪魔の妹フランドール」 + 闇属性モンスター×２
+このカードは融合召喚でのみＥＸデッキから特殊召喚できる。このカード名の②③の効果は１ターンに１度しか使用できない。①：融合召喚したこのカードがモンスターゾーンに存在する限り、お互いの手札・フィールドから墓地へ送られるモンスターは墓地へは行かず除外される。②：「スカーレット悪魔の妹フランドール」を素材としてこのカードが融合召喚に成功した場合に発動できる。相手フィールドのモンスターを全て破壊する。③：このカードがフィールドから墓地へ送られた場合、「スカーレット・デビル・シスターズ」以外の自分の墓地・除外状態の「スカーレット」モンスターを２体まで対象として発動できる。そのモンスターを特殊召喚する。
+
+</details>
+
 ### Alternate Artworks
 <details>
 <summary>Click to show</summary>
