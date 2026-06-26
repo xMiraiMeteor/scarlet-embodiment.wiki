@@ -17,7 +17,18 @@
 </table>
 
 ### Card effect
+<details open>
+<summary>English</summary>
+
 > Cannot be destroyed by Spell/Trap effects. You can only use each of the following effects of "Flandre the Scarlet Devil's Sister" once per turn. If a "Scarlet" monster is banished face-up (except during the Damage Step): You can target 2 of your banished DARK monsters, except "Flandre the Scarlet Devil's Sister"; Special Summon this card from your hand, and if you do, shuffle those targets into the Deck. During the Main Phase (Quick Effect): You can banish 1 "Scarlet" Quick-Play Spell from your GY; destroy all other monsters on the field.
+
+</details>
+<details>
+<summary>Japanese</summary>
+
+>このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：「スカーレット」モンスターが表側で除外された場合、除外されている自分のモンスターの中から、「スカーレット悪魔の{妹|いもうと}フランドール」以外の除外されている自分の闇属性モンスター2体を対象として発動できる。このカードを手札から特殊召喚し、対象のモンスターをデッキに戻す。②：自分・相手のメインフェイズに、自分の墓地の「スカーレット」族速攻魔法カード１体を除外して発動できる。フィールドの他のモンスターを全て破壊する。③：このカードはモンスターゾーンに存在する限り、魔法・罠カードの効果では破壊されない。
+
+</details>
 
 ### Alternate Artworks
 <details>
