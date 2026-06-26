@@ -17,7 +17,18 @@
 </table>
 
 ### Card effect
+<details open>
+<summary>English</summary>
+
 > This card's name becomes "Flandre the Scarlet Devil's Sister" while on the field. You can only use each of the following effects of "Flandre the Diabolic Scarlet Wave" once per turn, and can only activate them while "Remilia the Scarlet Devil" is on your field or in your GY. If a monster(s) you control is destroyed by battle or card effect: You can Special Summon this card from the GY (if it was there when the monster was destroyed) or hand (even if not). During the Main Phase (Quick Effect): You can place 1 "Scarlet" Quick-Play Spell from your hand or banishment on the bottom of the Deck; destroy 1 monster your opponent controls.
+
+</details>
+<details>
+<summary>Japanese</summary>
+
+> このカード名の①③の効果はそれぞれ１ターンに１度しか使用できない、自分のフィールドか墓地に「スカーレット悪魔レミリア」が存在する場合にしか発動できない。①：このカードが手札・墓地に存在し、自分フィールドのモンスターが戦闘・効果で破壊された場合に発動できる。このカードを特殊召喚する。②：このカードはモンスターゾーンに存在する限り、カード名を「スカーレット悪魔の{妹|いもうと}フランドール」として扱う。③：自分・相手のメインフェイズに、手札・除外状態から「スカーレット」速攻魔法カード１枚をデッキの一番下に戻して発動できる。相手フィールドのモンスター１体を破壊し。
+
+</details>
 
 ### Alternate Artworks
 <details>
