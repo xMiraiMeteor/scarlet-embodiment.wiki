@@ -17,8 +17,21 @@
 </table>
 
 ### Card effect
+<details open>
+<summary>English</summary>
+
 > "Remilia the Scarlet Devil" + 1 DARK monster<br/>
 Must be either Fusion Summoned, or Special Summoned (from your Extra Deck) during the turn a DARK monster's effect was activated, by banishing 1 Level 7 or higher Zombie monster you control as material. You can only Special Summon "Remilia the Eternal Young Scarlet Moon" once per turn this way, no matter which method you use. This card's name becomes "Remilia the Scarlet Devil" while on the field or in the GY. If this card is Special Summoned: You can add 1 "Scarlet" card from your Deck to your hand. If this card attacks a Defense Position monster, inflict piercing battle damage to your opponent.
+
+</details>
+<details>
+<summary>Japanese</summary>
+
+>「スカーレット悪魔レミリア」 + 闇属性モンスター
+「{永|えい}{遠|えん}のスカーレット{幼|おさな}き月レミリア」は１ターンに１度、融合召喚及び以下の方法でのみ特殊召喚できる。●闇属性モンスターの効果が発動したターン、自分フィールドのレベル７以上のアンデット族・闇属性モンスター１体を除外した場合にＥＸデッキから特殊召喚できる。①：このカードのカード名は、フィールド・墓地に存在する限り「スカーレット悪魔レミリア」として扱う。②：このカードが特殊召喚した場合に発動できる。デッキから「スカーレット」カード１枚を手札に加える。③：このカードが守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ相手に戦闘ダメージを与える。
+
+</details>
+
 ### Alternate Artworks
 <details>
 <summary>Click to show</summary>
