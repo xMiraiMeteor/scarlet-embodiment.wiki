@@ -17,7 +17,18 @@
 </table>
 
 ### Card effect
+<details open>
+<summary>English</summary>
+
 > If you control a "Scarlet" monster other than "Koakuma the Scarlet Assistant", you can Special Summon this card (from your hand). You can only Special Summon "Koakuma the Scarlet Assistant" once per turn this way. If this card is banished: You can target 1 "Scarlet" Spell/Trap in your GY or banishment; place it on the bottom of the Deck, then draw 1 card. You can only use this effect of "Koakuma the Scarlet Assistant" once per turn.
+
+</details>
+<details>
+<summary>Japanese</summary>
+
+>このカード名の、①の方法による特殊召喚は１ターンに１度しかできず、②の効果はそれぞれ１ターンに１度しか使用できない。①：自分フィールドに「スカーレットアシスタント{小|こ}{悪魔|あくま}」以外の「スカーレット」モンスターが存在する場合、このカードは手札から特殊召喚できる。②：このカードが除外された場合、自分の墓地・除外状態の「スカーレット」魔法・罠カード１枚を対象として発動できる。そのカードをデッキの一番下に戻す。その後、自分は１枚ドローする。
+
+</details>
 
 ### Alternate Artworks
 <details>
