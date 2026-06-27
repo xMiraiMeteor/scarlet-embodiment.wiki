@@ -220,7 +220,7 @@ end
 
 ## Miscellaneous
 ### Artwork sources
-- Standard artwork: [https://www.pixiv.net/en/artworks/123025730]()
+- Standard artwork: [https://www.pixiv.net/en/artworks/123025730](https://www.pixiv.net/en/artworks/123025730)
 
 ### Original version
 <img width="300" src="https://i.imgur.com/zZkMSdK.png">
