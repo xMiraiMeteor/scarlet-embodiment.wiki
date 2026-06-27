@@ -1,7 +1,7 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Sakuya the Maid of the Scarlet Devil</u></b><br/>
-<b>Japanese:</b> スカーレット悪魔のメイド<ruby>咲<rt>さく</rt></ruby><ruby>夜<rt>や</rt></ruby> &middot; <b>Base:</b> スカーレット悪魔のメイド咲夜 &middot; <b>Kana:</b> スカーレット悪魔のメイドさくや &middot; <b>Romaji:</b> Sukāretto Akuma no Meido Sakuya &middot; <b>Translated:</b> Scarlet Devil Maid Sakuya</p>
+<b>Japanese:</b> スカーレット悪魔のメイド<ruby>咲<rt>さく</rt></ruby><ruby>夜<rt>や</rt></ruby> &middot; <b>Base:</b> スカーレット悪魔のメイド咲夜 &middot; <b>Kana:</b> スカーレット悪魔のメイドさくや &middot; <b>Rōmaji:</b> Sukāretto Akuma no Meido Sakuya &middot; <b>Translated:</b> Scarlet Devil Maid Sakuya</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140333.png">
 <img width="300" src="https://i.imgur.com/5TVXUg0.png"></p>
 <table align="center">
