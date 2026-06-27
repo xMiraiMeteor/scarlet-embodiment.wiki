@@ -1,7 +1,7 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Scarlet Sign "Scarlet "Meister"</u></b><br/>
-<b>Japanese:</b> <ruby>紅<rt>べに</rt></ruby><ruby>符<rt>ふ</rt></ruby>「スカーレットマイスタ」 &middot; <b>Base:</b> 紅符「スカーレットマイスタ」 &middot; <b>Kana:</b> べにふ「スカーレットマイスタ」 &middot; <b>Romaji:</b> Kurenai Fu "Sukāretto Maisuta" &middot; <b>Translated:</b> Scarlet Sign "Scarlet Meister"</p>
+<b>Japanese:</b> <ruby>紅<rt>べに</rt></ruby><ruby>符<rt>ふ</rt></ruby>「スカーレットマイスタ」 &middot; <b>Base:</b> 紅符「スカーレットマイスタ」 &middot; <b>Kana:</b> べにふ「スカーレットマイスタ」 &middot; <b>Rōmaji:</b> Kurenai Fu "Sukāretto Maisuta" &middot; <b>Translated:</b> Scarlet Sign "Scarlet Meister"</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/26521740.png">
 <img width="300" src="https://i.imgur.com/xwwJREE.png"></p>
 <table align="center">
