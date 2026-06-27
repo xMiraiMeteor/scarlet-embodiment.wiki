@@ -1,7 +1,7 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Scarlet Gathering</u></b><br/>
-<b>Japanese:</b> スカーレット・ギャザリング &middot; <b>Romaji:</b> Sukāretto Gyazaringu &middot; <b>Translated:</b> Scarlet Gathering</p>
+<b>Japanese:</b> スカーレット・ギャザリング &middot; <b>Rōmaji:</b> Sukāretto Gyazaringu &middot; <b>Translated:</b> Scarlet Gathering</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/95427570.png">
 <img width="300" src="https://i.imgur.com/punvDbt.png"></p>
 <table align="center">
