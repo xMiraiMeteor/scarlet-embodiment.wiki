@@ -27,12 +27,12 @@ All members of the archetype are DARK Attribute, and are of varying Types:
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/89155913.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Flandre-the-Scarlet-Devil's-Sister">Flandre the Scarlet Devil's Sister</a> | Effect Monster | Field presence<br/>Mutual destruction |
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/28071816.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Flandre-the-Diabolic-Scarlet-Wave">Flandre the Diabolic Scarlet Wave</a> | Effect Monster | Follow-up<br/>Field presence<br/>Non-target destruction |
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19053430.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Remilia-the-Eternal-Young-Scarlet-Moon">Remilia the Eternal Young Scarlet Moon</a> | Fusion Effect Monster | Searcher<br/>Field presence |
-| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/42042191.png" width="150"> | The Scarlet Devil Sisters | Fusion Effect Monster | Floodgate<br/>Destruction<br/>Follow-up |
-| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/12993025.png" width="150"> | Flandre the Devil of Scarlet Blood | Fusion Effect Monster | Destruction<br/>Field presence<br/>Non-target removal |
-| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140333.png" width="150"> | Sakuya the Maid of the Scarlet Devil | Synchro Effect Monster | Negate<br/>Monster protection |
-| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811495.png" width="150"> | Patchouli the Scarlet Librarian | Link Effect Monster | Omni-starter<br/>Searcher<br/>Extra body |
-| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/44386465.png" width="150"> | Patchouli the Unmovable Scarlet Librarian | Link Effect Monster | Recursion<br/>Extra body |
-| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/30773363.png" width="150"> | Sakuya the Scarlet Maid | Link Effect Monster | Combo starter<br/>Negate |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/42042191.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/The-Scarlet-Devil-Sisters">The Scarlet Devil Sisters</a> | Fusion Effect Monster | Floodgate<br/>Destruction<br/>Follow-up |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/12993025.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Flandre-the-Devil-of-Scarlet-Blood">Flandre the Devil of Scarlet Blood</a> | Fusion Effect Monster | Destruction<br/>Field presence<br/>Non-target removal |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140333.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Sakuya-the-Maid-of-the-Scarlet Devil">Sakuya the Maid of the Scarlet Devil</a> | Synchro Effect Monster | Negate<br/>Monster protection |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811495.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Patchouli-the-Scarlet-Librarian">Patchouli the Scarlet Librarian</a> | Link Effect Monster | Omni-starter<br/>Searcher<br/>Extra body |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/44386465.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Patchouli-the-Unmovable-Scarlet-Librarian">Patchouli the Unmovable Scarlet Librarian</a> | Link Effect Monster | Recursion<br/>Extra body |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/30773363.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Sakuya-the-Scarlet-Maid">Sakuya the Scarlet Maid</a> | Link Effect Monster | Combo starter<br/>Negate |
 
 ### Spells
 
@@ -40,16 +40,16 @@ All members of the archetype are DARK Attribute, and are of varying Types:
 | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/95427570.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Scarlet-Gathering">Scarlet Gathering</a> | Normal | Starter<br/>Searcher<br/>Recovery |
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/74647294.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Scarlet-Devil-Mansion">Scarlet Devil Mansion</a> | Field | Recovery<br/>Buff<br/>Follow-up 
-| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/26521740.png" width="150"> | Scarlet Sign "Scarlet Meister" | Quick-Play | Negate<br/>Destruction |
-| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19676015.png" width="150"> | Scarlet Nights | Quick-Play | Fusion Summon<br/>Extra bodies |
-| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/74085844.png" width="150"> | Taboo "Four of a Kind" | Quick-Play | Extra bodies |
-| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/77903043.png" width="150"> | Taboo "Kagome, Kagome" | Quick-Play | Bouncer<br/>Hand rip<br/>Debuff |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/26521740.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Scarlet-Sign-%22Scarlet-Meister%22">Scarlet Sign "Scarlet Meister"</a> | Quick-Play | Negate<br/>Destruction |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19676015.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Scarlet-Nights">Scarlet Nights</a> | Quick-Play | Fusion Summon<br/>Extra bodies |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/74085844.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Taboo-%22Four-of-a-Kind%22">Taboo "Four of a Kind"</a> | Quick-Play | Extra bodies |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/77903043.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Taboo-%22Kagome,-Kagome%22">Taboo "Kagome, Kagome"</a> | Quick-Play | Bouncer<br/>Hand rip<br/>Debuff |
 
 ### Trap(s)
 
 | Image | Name | Subcategory | Role/Purpose |
 | --- | --- | --- | --- |
-| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/53930930.png" width="150"> | Embodiment of Scarlet Devil | Continuous | Disruption<br/>Board builder<br/>Self-destruction |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/53930930.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Embodiment-of-Scarlet-Devil">Embodiment of Scarlet Devil</a> | Continuous | Disruption<br/>Board builder<br/>Self-destruction |
 
 ## Playing style
 This archetype focuses on Summoning key monsters for field presence, like "Remilia the Scarlet Devil" and "Flandre the Scarlet Devil's Sister", along with Setting their associated Quick-Play Spell Cards that resembles their in-lore Spell Cards. The gameplay also focuses on the GY and banishment, making it viable with other archetypes like Orcust. The archetype can be inserted into almost any DARK decks, since the only locks you get here is the" only Special Summon DARK restriction".
