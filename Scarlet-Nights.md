@@ -292,7 +292,7 @@ end
 
 ## Miscellaneous
 ### Artwork sources
-- Standard artwork: [https://www.deviantart.com/kanekiru/art/Scarlet-Dance-554907165]()
+- Standard artwork: [https://www.deviantart.com/kanekiru/art/Scarlet-Dance-554907165](https://www.deviantart.com/kanekiru/art/Scarlet-Dance-554907165)
 
 ### Original version
 <img width="300" src="https://i.imgur.com/ACRCDxH.png">
