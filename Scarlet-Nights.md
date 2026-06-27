@@ -1,7 +1,7 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Scarlet Nights</u></b><br/>
-<b>Japanese:</b> スカーレット・ナイト &middot; <b>Romaji:</b> Sukāretto Naito &middot; <b>Translated:</b> Scarlet Night</p>
+<b>Japanese:</b> スカーレット・ナイト &middot; <b>Rōmaji:</b> Sukāretto Naito &middot; <b>Translated:</b> Scarlet Night</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19676015.png">
 <img width="300" src="https://i.imgur.com/0uNWPXz.png"></p>
 <table align="center">
