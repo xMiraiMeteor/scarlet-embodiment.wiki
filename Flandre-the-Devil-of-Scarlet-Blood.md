@@ -1,7 +1,7 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Flandre the Devil of Scarlet Blood</u></b><br/>
-<b>Japanese:</b> スカーレット<ruby>血<rt>けつ</rt></ruby><ruby>液<rt>えき</rt></ruby>の悪魔フランドール &middot; <b>Base:</b> スカーレット血液の悪魔フランドール &middot; <b>Kana:</b> スカーレットけつえきの悪魔フランドール &middot; <b>Romaji:</b> Sukāretto Ketsueki no Akuma Furandōru &middot; <b>Translated:</b> Scarlet Blood Devil Flandre</p>
+<b>Japanese:</b> スカーレット<ruby>血<rt>けつ</rt></ruby><ruby>液<rt>えき</rt></ruby>の悪魔フランドール &middot; <b>Base:</b> スカーレット血液の悪魔フランドール &middot; <b>Kana:</b> スカーレットけつえきの悪魔フランドール &middot; <b>Rōmaji:</b> Sukāretto Ketsueki no Akuma Furandōru &middot; <b>Translated:</b> Scarlet Blood Devil Flandre</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/12993025.png">
 <img width="300" src="https://i.imgur.com/fqr2Hb2.png"></p>
 <table align="center">
