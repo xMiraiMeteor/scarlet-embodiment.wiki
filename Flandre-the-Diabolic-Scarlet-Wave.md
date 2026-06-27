@@ -247,7 +247,7 @@ end
 
 ## Miscellaneous
 ### Artwork sources
-- Standard artwork: [https://www.pixiv.net/en/artworks/109626478]()
+- Standard artwork: [https://www.pixiv.net/en/artworks/109626478](https://www.pixiv.net/en/artworks/109626478)
 - Alternate artwork 1, including the Extended Art variant: [From: Touhou Gensou Eclipse](https://danbooru.donmai.us/posts/8774177)
 
 ### Original version
