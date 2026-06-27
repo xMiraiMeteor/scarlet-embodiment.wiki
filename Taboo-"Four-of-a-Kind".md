@@ -1,7 +1,7 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Taboo "Four of a Kind"</u></b><br/>
-<b>Japanese:</b> <ruby>禁忌<rt>きんき</rt></ruby>「フォーオブアカインド」 &middot; <b>Base:</b> 禁忌「フォーオブアカインド」 &middot; <b>Kana:</b> きんき「フォーオブアカインド」 &middot; <b>Romaji:</b> Kinki "Fōobuakaindo" &middot; <b>Translated:</b> Taboo "Four of a Kind"</p>
+<b>Japanese:</b> <ruby>禁忌<rt>きんき</rt></ruby>「フォーオブアカインド」 &middot; <b>Base:</b> 禁忌「フォーオブアカインド」 &middot; <b>Kana:</b> きんき「フォーオブアカインド」 &middot; <b>Rōmaji:</b> Kinki "Fōobuakaindo" &middot; <b>Translated:</b> Taboo "Four of a Kind"</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/74085844.png">
 <img width="300" src="https://i.imgur.com/PUvgdFv.png"></p>
 <table align="center">
