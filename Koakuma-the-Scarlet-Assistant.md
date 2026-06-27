@@ -175,9 +175,9 @@ end
 ## Miscellaneous
 ### Artwork sources
 - Standard artwork: [https://www.bilibili.com/h5/mall/digital-card/home?-Abrowser=live&act_id=105435
-]()
+](https://www.bilibili.com/h5/mall/digital-card/home?-Abrowser=live&act_id=105435)
 - Alternate artwork 1, including the Extended Art variant: [From the game: Touhou Lost Word](https://imgur.com/a/r4pGbE7)
-- Alternate artwork 2: [https://x.com/i/status/1736295166443737372]()
+- Alternate artwork 2: [https://x.com/i/status/1736295166443737372](https://x.com/i/status/1736295166443737372)
 
 ### Original version
 <img width="300" src="https://i.imgur.com/IyDotef.png">
