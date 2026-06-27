@@ -276,6 +276,6 @@ end
 
 ## Miscellaneous
 ### Artwork sources
-- Standard artwork: [https://danbooru.donmai.us/posts/3363675]()
-- Alternate artwork 1: [https://danbooru.donmai.us/posts/10152043]()
-- Alternate artwork 2: [https://www.pixiv.net/en/artworks/139807608]()
+- Standard artwork: [https://danbooru.donmai.us/posts/3363675](https://danbooru.donmai.us/posts/3363675)
+- Alternate artwork 1: [https://danbooru.donmai.us/posts/10152043](https://danbooru.donmai.us/posts/10152043)
+- Alternate artwork 2: [https://www.pixiv.net/en/artworks/139807608](https://www.pixiv.net/en/artworks/139807608)
