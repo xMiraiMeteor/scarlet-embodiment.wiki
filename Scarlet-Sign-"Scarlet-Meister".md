@@ -214,5 +214,5 @@ end
 
 ## Miscellaneous
 ### Artwork sources
-- Standard artwork: [https://danbooru.donmai.us/posts/3759209]()
-- Alternate artwork 1: [https://www.pixiv.net/en/artworks/53998812]()
+- Standard artwork: [https://danbooru.donmai.us/posts/3759209](https://danbooru.donmai.us/posts/3759209)
+- Alternate artwork 1: [https://www.pixiv.net/en/artworks/53998812](https://www.pixiv.net/en/artworks/53998812)
