@@ -21,7 +21,6 @@
 ● Banish 1 "Scarlet" Quick-Play Spell from your GY, except "Scarlet Sign "Scarlet Meister"", and if you do, destroy 1 of those targeted face-up cards.
 You can only activate 1 "Scarlet Sign "Scarlet Meister"" per turn.
 
-
 </details>
 <details>
 <summary>Japanese</summary>
