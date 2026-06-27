@@ -1,7 +1,7 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Taboo "Kagome, Kagome"</u></b><br/>
-<b>Japanese:</b> <ruby>禁忌<rt>きんき</rt></ruby>「カゴメカゴメ」 &middot; <b>Base:</b> 禁忌「カゴメカゴメ」 &middot; <b>Kana:</b> きんき「カゴメカゴメ」 &middot; <b>Romaji:</b> Kinki "Kagomekagome" &middot; <b>Translated:</b> Taboo "Kagome, Kagome"</p>
+<b>Japanese:</b> <ruby>禁忌<rt>きんき</rt></ruby>「カゴメカゴメ」 &middot; <b>Base:</b> 禁忌「カゴメカゴメ」 &middot; <b>Kana:</b> きんき「カゴメカゴメ」 &middot; <b>Rōmaji:</b> Kinki "Kagomekagome" &middot; <b>Translated:</b> Taboo "Kagome, Kagome"</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/77903043.png">
 <img width="300" src="https://i.imgur.com/U9pvK4G.png"></p>
 <table align="center">
