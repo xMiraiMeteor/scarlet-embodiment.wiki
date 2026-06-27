@@ -236,13 +236,13 @@ end
 
 ## Miscellaneous
 ### Artwork sources
-- Standard artwork: [https://www.pixiv.net/en/artworks/146442482]()
-- Alternate artwork 1: [https://www.pixiv.net/en/artworks/142118971]()
-- Alternate artwork 2: [https://www.pixiv.net/en/artworks/97057867]()
+- Standard artwork: [https://www.pixiv.net/en/artworks/146442482](https://www.pixiv.net/en/artworks/146442482)
+- Alternate artwork 1: [https://www.pixiv.net/en/artworks/142118971](https://www.pixiv.net/en/artworks/142118971)
+- Alternate artwork 2: [https://www.pixiv.net/en/artworks/97057867](https://www.pixiv.net/en/artworks/97057867)
 - Alternate artwork 3, including the Extended Art variant: [From: Hakurei Frontier Spell Strive](https://danbooru.donmai.us/posts/8860336)
 - Alternate artwork 4, including the Extended Art variant: [From the game: Touhou Lost Word](https://imgur.com/a/r4pGbE7)
-- Alternate artwork 5: [https://danbooru.donmai.us/posts/7027498]()
-- Alternate artwork 6: [https://danbooru.donmai.us/posts/9860368]()
+- Alternate artwork 5: [https://danbooru.donmai.us/posts/7027498](https://danbooru.donmai.us/posts/7027498)
+- Alternate artwork 6: [https://danbooru.donmai.us/posts/9860368](https://danbooru.donmai.us/posts/9860368)
 
 ### Original version
 <img width="300" src="https://i.imgur.com/Jt4sz9k.png">
