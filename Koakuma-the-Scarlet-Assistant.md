@@ -1,7 +1,7 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Koakuma the Scarlet Assistant</u></b><br/>
-<b>Japanese:</b> スカーレットアシスタント<ruby>小<rt>こ</rt></ruby><ruby>悪魔<rt>あくま</rt></ruby> &middot; <b>Base:</b> スカーレットアシスタント小悪魔 &middot; <b>Kana:</b> スカーレットアシスタントこあくま &middot; <b>Romaji:</b> Sukāretto Ashisutanto Koakuma &middot; <b>Translated:</b> Scarlet Assistant Little Demon</p>
+<b>Japanese:</b> スカーレットアシスタント<ruby>小<rt>こ</rt></ruby><ruby>悪魔<rt>あくま</rt></ruby> &middot; <b>Base:</b> スカーレットアシスタント小悪魔 &middot; <b>Kana:</b> スカーレットアシスタントこあくま &middot; <b>Rōmaji:</b> Sukāretto Ashisutanto Koakuma &middot; <b>Translated:</b> Scarlet Assistant Little Devil</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/52362024.png">
 <img width="300" src="https://i.imgur.com/MVXzmTW.png"></p>
 <table align="center">
