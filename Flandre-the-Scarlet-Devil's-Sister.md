@@ -1,7 +1,7 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Flandre the Scarlet Devil's Sister</u></b><br/>
-<b>Japanese:</b> スカーレット<ruby>悪<rt>あく</rt></ruby><ruby>魔<rt>ま</rt></ruby>の<ruby>妹<rt>いもうと</rt></ruby>フランドール &middot; <b>Base:</b> スカーレット悪魔の妹フランドール &middot; <b>Kana:</b> スカーレットあくまのいもうとフランドール &middot; <b>Romaji:</b> Sukāretto Akuma no Imōto Furandōru &middot; <b>Translated:</b> Scarlet Devil's Younger Sister Flandre</p>
+<b>Japanese:</b> スカーレット<ruby>悪<rt>あく</rt></ruby><ruby>魔<rt>ま</rt></ruby>の<ruby>妹<rt>いもうと</rt></ruby>フランドール &middot; <b>Base:</b> スカーレット悪魔の妹フランドール &middot; <b>Kana:</b> スカーレットあくまのいもうとフランドール &middot; <b>Rōmaji:</b> Sukāretto Akuma no Imōto Furandōru &middot; <b>Translated:</b> Scarlet Devil's Younger Sister Flandre</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/89155913.png">
 <img width="300" src="https://i.imgur.com/SmjWrHk.png"></p>
 <table align="center">
