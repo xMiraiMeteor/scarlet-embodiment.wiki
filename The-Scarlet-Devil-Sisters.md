@@ -1,7 +1,7 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>The Scarlet Devil Sisters</u></b><br/>
-<b>Japanese:</b> スカーレット・デビル・シスターズ &middot; <b>Romaji:</b> Sukāretto Debiru Shisutāzu &middot; <b>Translated:</b> Scarlet Devil Sisters</p>
+<b>Japanese:</b> スカーレット・デビル・シスターズ &middot; <b>Rōmaji:</b> Sukāretto Debiru Shisutāzu &middot; <b>Translated:</b> Scarlet Devil Sisters</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/42042191.png">
 <img width="300" src="https://i.imgur.com/ZCzzxns.png"></p>
 <table align="center">
