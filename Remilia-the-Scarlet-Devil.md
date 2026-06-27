@@ -1,7 +1,7 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Remilia the Scarlet Devil</u></b><br/>
-<b>Japanese:</b> スカーレット<ruby>悪<rt>あく</rt></ruby><ruby>魔<rt>ま</rt></ruby>レミリア &middot; <b>Base:</b> スカーレット悪魔レミリア &middot; <b>Kana:</b> スカーレットあくまレミリア &middot; <b>Romaji:</b> Sukāretto Akuma Remiria &middot; <b>Translated:</b> Scarlet Devil Remilia</p>
+<b>Japanese:</b> スカーレット<ruby>悪<rt>あく</rt></ruby><ruby>魔<rt>ま</rt></ruby>レミリア &middot; <b>Base:</b> スカーレット悪魔レミリア &middot; <b>Kana:</b> スカーレットあくまレミリア &middot; <b>Rōmaji:</b> Sukāretto Akuma Remiria &middot; <b>Translated:</b> Scarlet Devil Remilia</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091144.png">
 <img width="300" src="https://i.imgur.com/0Oq95Hm.png"></p>
 <table align="center">
