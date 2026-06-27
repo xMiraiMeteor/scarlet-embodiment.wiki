@@ -196,7 +196,7 @@ end
 
 ## Miscellaneous
 ### Artwork sources
-- Standard artwork: [https://www.pixiv.net/en/artworks/115992903]()
+- Standard artwork: [https://www.pixiv.net/en/artworks/115992903](https://www.pixiv.net/en/artworks/115992903)
 
 ### Original version
 <img width="300" src="https://i.imgur.com/NjTlyMx.png">
