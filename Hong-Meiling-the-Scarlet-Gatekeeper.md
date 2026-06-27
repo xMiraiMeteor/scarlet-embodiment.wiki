@@ -190,10 +190,10 @@ end
 
 ## Miscellaneous
 ### Artwork sources
-- Standard artwork: [https://www.zerochan.net/3440900]()
+- Standard artwork: [https://www.zerochan.net/3440900](https://www.zerochan.net/3440900)
 - Alternate artwork 1, including the Extended Art variant: [From the game: Touhou Lost Word](https://imgur.com/a/r4pGbE7)
-- Alternate artwork 2: [https://x.com/USUMENO_/status/1735932777378512943]()
-- Alternate artwork 3: [https://www.pixiv.net/en/artworks/97355369]()
+- Alternate artwork 2: [https://x.com/USUMENO_/status/1735932777378512943](https://x.com/USUMENO_/status/1735932777378512943)
+- Alternate artwork 3: [https://www.pixiv.net/en/artworks/97355369](https://www.pixiv.net/en/artworks/97355369)
 
 ### Original version
 <img width="300" src="https://i.imgur.com/7XbZnmX.png">
