@@ -20,7 +20,6 @@
 > Fusion Summon 1 DARK Fusion Monster from your Extra Deck, using monsters from your hand or field. If Summoning a "Scarlet" Fusion Monster this way, you can also banish monsters from your GY as material. During your Main Phase: You can banish this card from your GY, then target up to 2 "Scarlet" monsters in your GY and/or banishment; Special Summon them in Defense Position, but their effects are negated. You can only use each effect of "Scarlet Nights" once per turn.
 
 </details>
-
 <details>
 <summary>Japanese</summary>
 
