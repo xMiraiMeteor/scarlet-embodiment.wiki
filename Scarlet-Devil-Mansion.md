@@ -28,7 +28,7 @@
 </details>
 
 ### Effect search categories
-- Change ATK/DEF &middot; Special Summon
+- Send to Hand &middot; Search &middot; Special Summon
 
 ## Card script
 <details>
