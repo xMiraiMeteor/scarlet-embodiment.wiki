@@ -36,8 +36,9 @@ Must first be Fusion Summoned. While you control this Fusion Summoned card, any 
 <details>
 <summary>Click to show</summary>
 <br/>
-<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/42042192.png">
-<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/42042193.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/42042192.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/42042193.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/42042194.png">
 </details>
 
 ### Effect search categories
@@ -279,3 +280,7 @@ end
 - Standard artwork: [https://danbooru.donmai.us/posts/3363675](https://danbooru.donmai.us/posts/3363675)
 - Alternate artwork 1: [https://danbooru.donmai.us/posts/10152043](https://danbooru.donmai.us/posts/10152043)
 - Alternate artwork 2: [https://www.pixiv.net/en/artworks/139807608](https://www.pixiv.net/en/artworks/139807608)
+- Alternate artwork 3: [https://www.pixiv.net/en/artworks/86037610](https://www.pixiv.net/en/artworks/86037610)
+
+### Original version
+<img width="300" src="https://i.imgur.com/j0HUta1.png">
