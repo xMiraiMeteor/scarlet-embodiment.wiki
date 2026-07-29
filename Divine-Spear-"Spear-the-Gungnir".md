@@ -139,3 +139,5 @@ end
 ### Artwork sources
 - Standard artwork: [https://danbooru.donmai.us/posts/1394417](https://danbooru.donmai.us/posts/1394417)
 - Alternate artwork 1: [https://x.com/itiyann/status/498468154629054464](https://x.com/itiyann/status/498468154629054464)
+- Alternate artwork 2: [https://www.pixiv.net/en/artworks/18018954](https://www.pixiv.net/en/artworks/18018954)
+- Alternate artwork 3: [https://www.pixiv.net/en/artworks/7641478](https://www.pixiv.net/en/artworks/7641478)
