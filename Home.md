@@ -4,7 +4,7 @@ The "Scarlet" archetype is based on the characters of the game "Touhou  Koumakyo
 The archetype currently contains:
 
 - 5 Main Deck Monsters
-- 6 Spell Cards
+- 8 Spell Cards
 - 1 Trap Card
 - 3 Fusion Monsters
 - 1 Synchro Monster
