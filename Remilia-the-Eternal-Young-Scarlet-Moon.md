@@ -36,8 +36,9 @@ Must be either Fusion Summoned, or Special Summoned (from your Extra Deck) durin
 <details>
 <summary>Click to show</summary>
 <br/>
-<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/19053431.png">
-<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/19053432.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19053431.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19053432.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19053433.png">
 </details>
 
 ### Effect search categories
