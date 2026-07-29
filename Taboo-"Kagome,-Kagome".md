@@ -9,7 +9,7 @@
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Property">Property</a></th><td><a href="https://yugipedia.com/wiki/Quick-Play_Spell_Card">Quick-Play</a> <img src="https://ms.yugipedia.com//0/05/Quick-Play.svg" width="28"></td></tr>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Password">Password</a></th><td>77903043</td></tr>
-<tr><th align="left">Effect types</th><td><a href="https://yugipedia.com/wiki/Effect">Effect</a>, <a href="https://yugipedia.com/wiki/Ignition-like_Effect">Ignition-like</a>, <a href="https://yugipedia.com/wiki/Condition">Condition</a></td></tr>
+<tr><th align="left">Effect types</th><td><a href="https://yugipedia.com/wiki/Condition">Condition</a>, <a href="https://yugipedia.com/wiki/Effect">Effect</a>, <a href="https://yugipedia.com/wiki/Ignition-like_Effect">Ignition-like</a>, <a href="https://yugipedia.com/wiki/Condition">Condition</a></td></tr>
 </tbody>
 </table>
 
