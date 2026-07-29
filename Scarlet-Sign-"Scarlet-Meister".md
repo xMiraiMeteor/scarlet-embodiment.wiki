@@ -29,6 +29,13 @@ You can only activate 1 "Scarlet Sign "Scarlet Meister"" per turn.
 
 </details>
 
+### Alternate Artworks
+<details>
+<summary>Click to show</summary>
+<br/>
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/26521741.png">
+</details>
+
 ### Effect search categories
 - Destroy Monster &middot; Destroy Spell/Trap &middot; Negate Effect
 
