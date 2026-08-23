@@ -247,4 +247,4 @@ end
 - Alternate artwork 6: [https://danbooru.donmai.us/posts/9860368](https://danbooru.donmai.us/posts/9860368)
 
 ### Original version
-<img width="300" src="https://i.imgur.com/Jt4sz9k.png">
+<img width="300" src="https://i.imgur.com/WLVBMXL.png">
