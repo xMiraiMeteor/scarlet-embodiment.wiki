@@ -230,4 +230,4 @@ end
 - Alternate artwork 2, including the Extended Art variant: [From: Touhou Gensou Eclipse](https://danbooru.donmai.us/posts/10140257)
 
 ### Original version
-<img width="300" src="https://i.imgur.com/ydkNDY0.png">
+<img width="300" src="https://i.imgur.com/1yFFwK2.png">
