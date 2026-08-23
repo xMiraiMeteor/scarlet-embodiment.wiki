@@ -228,4 +228,4 @@ end
 - Standard artwork: [https://www.pixiv.net/en/artworks/75455073](https://www.pixiv.net/en/artworks/75455073)
 
 ### Original version
-<img width="300" src="https://i.imgur.com/fn4t5uZ.png">
+<img width="300" src="https://i.imgur.com/UaycLGm.png">
