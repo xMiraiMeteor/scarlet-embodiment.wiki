@@ -241,4 +241,4 @@ end
 - Alternate artwork 3: [https://www.pixiv.net/en/artworks/97355369](https://www.pixiv.net/en/artworks/97355369)
 
 ### Original version
-<img width="300" src="https://i.imgur.com/9zQwf6A.png">
+<img width="300" src="https://i.imgur.com/uFGk7Z1.png">
