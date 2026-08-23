@@ -273,4 +273,4 @@ end
 - Alternate artwork 7: [https://danbooru.donmai.us/posts/9860370](https://danbooru.donmai.us/posts/9860370)
 
 ### Original version
-<img width="300" src="https://i.imgur.com/mYLYB42.png">
+<img width="300" src="https://i.imgur.com/5erusD2.png">
