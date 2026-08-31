@@ -1,9 +1,9 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Flandre the Diabolic Scarlet Wave</u></b><br/>
-<b>Japanese:</b> <ruby>恐<rt>おそ</rt></ruby>ろしいのスカーレット<ruby>波動<rt>はどう</rt></ruby>フランドール &middot; <b>Base:</b> 恐ろしいのスカーレット波動フランドール &middot; <b>Kana:</b> おそろしいのスカーレットはどうフランドール <b>Rōmaji:</b> Osoroshī no Sukāretto Hadō Furandōru &middot; <b>Translated:</b> Diabolic Scarlet Wave Flandre</p>
+<b>Japanese:</b> <ruby>恐<rt>おそ</rt></ruby>ろしいのスカーレット<ruby>波動<rt>はどう</rt></ruby> フランドール &middot; <b>Base:</b> 恐ろしいのスカーレット波動 フランドール &middot; <b>Kana:</b> おそろしいのスカーレットはどう フランドール <b>Rōmaji:</b> Osoroshī no Sukāretto Hadō Furandōru &middot; <b>Translated:</b> Diabolic Scarlet Wave Flandre</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/28071816.png">
-<img width="300" src="https://i.imgur.com/w17kVxP.png"></p>
+<img width="300" src="https://i.imgur.com/0Bxnamk.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -30,12 +30,19 @@
 
 </details>
 
-### Alternate Artworks
+### Gallery
 <details>
-<summary>Click to show</summary>
+<summary>English</summary>
 <br/>
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/28071817.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/28071818.png">
+</details>
+
+<details>
+<summary>Japanese</summary>
+<br/>
+<img width="150" src="https://i.imgur.com/oIrDPv5.png">
+<img width="150" src="https://i.imgur.com/cQ3Bw6p.png">
 </details>
 
 ### Effect search categories
@@ -47,7 +54,7 @@
 
 ```lua
 --Flandre the Diabolic Scarlet Wave
---恐ろしいのスカーレット波動フランドール
+--恐ろしいのスカーレット波動 フランドール
 local s,id=GetID()
 function s.initial_effect(c)
 	--This card's name becomes "Flandre the Scarlet Devil's Sister" while on the field
@@ -151,7 +158,7 @@ end
 
 ```lua
 --Flandre the Diabolic Scarlet Wave
---恐ろしいのスカーレット波動フランドール
+--恐ろしいのスカーレット波動 フランドール
 local s,id,o=GetID()
 function s.initial_effect(c)
 	aux.AddCodeList(c,89155913,11091144) --"Flandre the Scarlet Devil's Sister", "Remilia the Scarlet Devil"
