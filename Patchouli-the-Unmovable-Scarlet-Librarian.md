@@ -1,9 +1,9 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Patchouli the Unmovable Scarlet Librarian</u></b><br/>
-<b>Japanese:</b> <ruby>動<rt>うご</rt></ruby>けないスカーレット<ruby>司書<rt>ししょ</rt></ruby>パチュリー &middot; <b>Base:</b> 動けないスカーレット司書パチュリー &middot; <b>Kana:</b> うごけないスカーレットししょパチュリー &middot; <b>Rōmaji:</b> Ugokenai Sukāretto Shisho Pachurī &middot; <b>Translated:</b> Unmovable Scarlet Librarian Patchouli</p>
+<b>Japanese:</b> <ruby>動<rt>うご</rt></ruby>かないスカーレット<ruby>司書<rt>ししょ</rt></ruby> パチュリー &middot; <b>Base:</b> 動かないスカーレット司書 パチュリー &middot; <b>Kana:</b> うごかないスカーレットししょ パチュリー &middot; <b>Rōmaji:</b> Ugokanai Sukāretto Shisho Pachurī &middot; <b>Translated:</b> Unmovable Scarlet Librarian Patchouli</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/44386465.png">
-<img width="300" src="https://i.imgur.com/nb52KAN.png"></p>
+<img width="300" src="https://i.imgur.com/ZxrTpxH.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -32,13 +32,23 @@ Cannot be destroyed by card effects while it points to a DARK monster. You can t
 
 </details>
 
-### Alternate Artworks
+### Gallery
 <details>
-<summary>Click to show</summary>
+<summary>English</summary>
 <br/>
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/44386465.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/44386466.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/44386467.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/44386468.png">
+</details>
+
+<details>
+<summary>Japanese</summary>
+<br/>
+<img width="150" src="https://i.imgur.com/ZxrTpxH.png">
+<img width="150" src="https://i.imgur.com/TwH1Aii.png">
+<img width="150" src="https://i.imgur.com/DM3rBoI.png">
+<img width="150" src="https://i.imgur.com/mOCIVat.png">
 </details>
 
 ### Effect search categories
@@ -49,7 +59,7 @@ Cannot be destroyed by card effects while it points to a DARK monster. You can t
 
 ```lua
 --Patchouli the Unmovable Scarlet Librarian
---動けないスカーレット司書パチュリー
+--動けないスカーレット司書 パチュリー
 local s,id=GetID()
 function s.initial_effect(c)
 	c:EnableReviveLimit()
@@ -125,7 +135,7 @@ end
 
 ```lua
 --Patchouli the Unmovable Scarlet Librarian
---動けないスカーレット司書パチュリー
+--動けないスカーレット司書 パチュリー
 local s,id,o=GetID()
 function s.initial_effect(c)
 	c:EnableReviveLimit()
