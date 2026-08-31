@@ -306,6 +306,7 @@ end
 ### Artwork sources
 - Standard artwork: [https://www.pixiv.net/en/artworks/108439202](https://www.pixiv.net/en/artworks/108439202)
 - Alternate artwork 1, including the Extended Art variant: [From: Touhou Gensou Eclipse](https://danbooru.donmai.us/posts/9217942)
+- Alternate artwork 2: [https://www.pixiv.net/en/artworks/95048251](https://www.pixiv.net/en/artworks/95048251)
 
 ### Original version
 <img width="300" src="https://i.imgur.com/c3euTPr.png">
