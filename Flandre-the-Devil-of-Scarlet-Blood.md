@@ -1,9 +1,9 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Flandre the Devil of Scarlet Blood</u></b><br/>
-<b>Japanese:</b> スカーレット<ruby>血<rt>けつ</rt></ruby><ruby>液<rt>えき</rt></ruby>の悪魔フランドール &middot; <b>Base:</b> スカーレット血液の悪魔フランドール &middot; <b>Kana:</b> スカーレットけつえきの悪魔フランドール &middot; <b>Rōmaji:</b> Sukāretto Ketsueki no Akuma Furandōru &middot; <b>Translated:</b> Scarlet Blood Devil Flandre</p>
+<b>Japanese:</b> スカーレット<ruby>血<rt>けつ</rt></ruby><ruby>液<rt>えき</rt></ruby>の悪魔 フランドール &middot; <b>Base:</b> スカーレット血液の悪魔 フランドール &middot; <b>Kana:</b> スカーレットけつえきの悪魔 フランドール &middot; <b>Rōmaji:</b> Sukāretto Ketsueki no Akuma Furandōru &middot; <b>Translated:</b> Scarlet Blood Devil Flandre</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/12993025.png">
-<img width="300" src="https://i.imgur.com/fqr2Hb2.png"></p>
+<img width="300" src="https://i.imgur.com/ha9oFZo.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -27,17 +27,24 @@ Must be Fusion Summoned. This card's name becomes "Flandre the Scarlet Devil's S
 <details>
 <summary>Japanese</summary>
 
-> 「スカーレット悪魔の{妹|いもうと}フランドール」 + 闇属性融合・Ｓモンスター<br/>
+> 「スカーレット悪魔の{妹|いもうと} フランドール」 + 闇属性融合・Ｓモンスター<br/>
 このカードは融合召喚でしか特殊召喚できない。このカード名の②③の効果は１ターンに１度しか使用できない。①：このカードのカード名は、フィールド・墓地に存在する限り「スカーレット悪魔の{妹|いもうと}フランドール」として扱う。②：このカードが特殊召喚した場合に発動できる。相手フィールドのカードを全て破壊する。③：自分・相手ターンに、墓地から闇属性融合・Ｓ・Ｘ・Ｌモンスター１枚を除外して発動できる。相手は自身のフィールドから１枚のモンスターを裏側で除外しなければならない。
 
 </details>
 
-### Alternate Artworks
+### Gallery
 <details>
-<summary>Click to show</summary>
+<summary>English</summary>
 <br/>
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/12993026.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/12993027.png">
+</details>
+
+<details>
+<summary>Japanese</summary>
+<br/>
+<img width="150" src="https://i.imgur.com/RYSG5j1.png">
+<img width="150" src="https://i.imgur.com/tos4jDQ.png">
 </details>
 
 ### Effect search categories
@@ -48,7 +55,7 @@ Must be Fusion Summoned. This card's name becomes "Flandre the Scarlet Devil's S
 
 ```lua
 --Flandre the Devil of Scarlet Blood
---スカーレット血液の悪魔フランドール
+--スカーレット血液の悪魔 フランドール
 local s,id=GetID()
 function s.initial_effect(c)
 	c:EnableReviveLimit()
@@ -142,7 +149,7 @@ end
 
 ```lua
 --Flandre the Devil of Scarlet Blood
---スカーレット血液の悪魔フランドール
+--スカーレット血液の悪魔 フランドール
 local s,id,o=GetID()
 function s.initial_effect(c)
 	aux.AddCodeList(c,89155913) --"Flandre the Scarlet Devil's Sister"
