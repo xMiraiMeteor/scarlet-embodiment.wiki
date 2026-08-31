@@ -45,8 +45,8 @@ Must be Fusion Summoned. This card's name becomes "Flandre the Scarlet Devil's S
 <summary>Japanese</summary>
 <br/>
 <img width="150" src="https://i.imgur.com/ha9oFZo.png">
-<img width="150" src="https://i.imgur.com/RYSG5j1.png">
-<img width="150" src="https://i.imgur.com/tos4jDQ.png">
+<img width="150" src="https://i.imgur.com/UeOlN5W.png">
+<img width="150" src="https://i.imgur.com/DvNwhvW.png">
 </details>
 
 ### Effect search categories
