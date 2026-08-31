@@ -1,9 +1,9 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Remilia the Scarlet Devil</u></b><br/>
-<b>Japanese:</b> スカーレット<ruby>悪<rt>あく</rt></ruby><ruby>魔<rt>ま</rt></ruby>レミリア &middot; <b>Base:</b> スカーレット悪魔レミリア &middot; <b>Kana:</b> スカーレットあくまレミリア &middot; <b>Rōmaji:</b> Sukāretto Akuma Remiria &middot; <b>Translated:</b> Scarlet Devil Remilia</p>
+<b>Japanese:</b> スカーレット<ruby>悪<rt>あく</rt></ruby><ruby>魔<rt>ま</rt></ruby> レミリア &middot; <b>Base:</b> スカーレット悪魔 レミリア &middot; <b>Kana:</b> スカーレットあくま レミリア &middot; <b>Rōmaji:</b> Sukāretto Akuma Remiria &middot; <b>Translated:</b> Scarlet Devil Remilia</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091144.png">
-<img width="300" src="https://i.imgur.com/0Oq95Hm.png"></p>
+<img width="300" src="https://i.imgur.com/StFPKkF.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -20,28 +20,43 @@
 <details open>
 <summary>English</summary>
 
-> Cannot be destroyed by monster effects. You can only use each of the following effects of "Remilia the Scarlet Devil" once per turn. If this card is Special Summoned, or if this card is destroyed by card effect: You can place 1 "Embodiment of Scarlet Devil" from your hand, Deck, or GY, face-up in your Spell & Trap Zone. You can banish 2 DARK monsters from your GY, except "Remilia the Scarlet Devil"; add 1 "Flandre the Scarlet Devil's Sister" or 1 card that mentions it from your Deck to your hand, except "Remilia the Scarlet Devil".
+> Cannot be destroyed by monster effects. You can only use each of the following effects of "Remilia the Scarlet Devil" once per turn. If this card is Normal or Special Summoned: You can place 1 "Embodiment of Scarlet Devil" from your hand, Deck, or GY, face-up in your Spell & Trap Zone. You can banish 2 DARK monsters from your GY, except "Remilia the Scarlet Devil"; add 1 "Flandre the Scarlet Devil's Sister" or 1 card that mentions it from your Deck to your hand, except "Remilia the Scarlet Devil".
 
 </details>
 <details>
 <summary>Japanese</summary>
 
-> このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：手札・フィールドのこのカードを墓地へ送って発動できる。自分の手札・デッキ・墓地から「Embodiment of Scarlet Devil」１枚を自分の魔法＆罠ゾーンに表側表示で置く。②：自分の墓地の「スカーレット悪魔レミリア」を除く、闇属性モンスター２体を除外して発動できる。「スカーレット悪魔レミリア」以外の「スカーレット悪魔の妹フランドール」１体またはそのカード名が記されたカード１枚をデッキから手札に加える。③：このカードはモンスターゾーンに存在する限り、モンスターの効果では破壊されない。
+> このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：手札・フィールドのこのカードを墓地へ送って発動できる。自分の手札・デッキ・墓地から「Embodiment of Scarlet Devil」１枚を自分の魔法＆罠ゾーンに表側表示で置く。②：自分の墓地の「スカーレット悪魔 レミリア」を除く、闇属性モンスター２体を除外して発動できる。「スカーレット悪魔 レミリア」を除く、「スカーレット悪魔の妹 フランドール」またはそのカード名が記されたカード１枚をデッキから手札に加える。③：このカードはモンスターゾーンに存在する限り、モンスターの効果では破壊されない。
 
 </details>
 
-### Alternate Artworks
+### Gallery
 <details>
-<summary>Click to show</summary>
+<summary>English</summary>
 <br/>
-<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/11091145.png">
-<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/11091146.png">
-<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/11091147.png">
-<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/11091148.png">
-<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/11091149.png">
-<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/11091150.png">
-<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/11091151.png">
-<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/11091152.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091144.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091145.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091146.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091147.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091148.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091149.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091150.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091151.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091152.png">
+</details>
+
+<details>
+<summary>Japanese</summary>
+<br/>
+<img width="150" src="https://i.imgur.com/StFPKkF.png">
+<img width="150" src="https://i.imgur.com/PWqory5.png">
+<img width="150" src="https://i.imgur.com/DI4ktBK.png">
+<img width="150" src="https://i.imgur.com/6eI3TXe.png">
+<img width="150" src="https://i.imgur.com/b5JmeK7.png">
+<img width="150" src="https://i.imgur.com/8DLboKm.png">
+<img width="150" src="https://i.imgur.com/gpa1xqb.png">
+<img width="150" src="https://i.imgur.com/0vWha3U.png">
+<img width="150" src="https://i.imgur.com/fUotLDn.png">
 </details>
 
 ### Effect search categories
@@ -53,7 +68,7 @@
 
 ```lua
 --Remilia the Scarlet Devil
---スカーレットデビルレミリア
+--スカーレットデビル レミリア
 local s,id=GetID()
 function s.initial_effect(c)
 	--Cannot be destroyed by monster effects
@@ -68,15 +83,14 @@ function s.initial_effect(c)
 	local e2=Effect.CreateEffect(c)
 	e2:SetDescription(aux.Stringid(id,0))
 	e2:SetType(EFFECT_TYPE_SINGLE+EFFECT_TYPE_TRIGGER_O)
-	e2:SetCode(EVENT_SPSUMMON_SUCCESS)
+	e2:SetCode(EVENT_SUMMON_SUCCESS)
     e2:SetProperty(EFFECT_FLAG_DELAY)
 	e2:SetCountLimit(1,id)
 	e2:SetTarget(s.pltg)
 	e2:SetOperation(s.plop)
 	c:RegisterEffect(e2)
 	local e3=e2:Clone()
-	e3:SetCode(EVENT_DESTROYED)
-	e3:SetCondition(function(e) return e:GetHandler():IsReason(REASON_EFFECT) end)
+	e3:SetCode(EVENT_SPSUMMON_SUCCESS)
 	c:RegisterEffect(e3)
     --Add 1 "Flandre the Scalet Devil's Sister" or 1 card that mentions it from your Deck to your hand
 	local e4=Effect.CreateEffect(c)
@@ -144,7 +158,7 @@ end
 
 ```lua
 --Remilia the Scarlet Devil
---スカーレットデビルレミリア
+--スカーレットデビル レミリア
 local s,id,o=GetID()
 function s.initial_effect(c)
 	aux.AddCodeList(c,53930930,89155913,11091144) --"Embodiment of Scarlet Devil", "Flandre the Scalet Devil's Sister", "Remilia the Scarlet Devil"
@@ -160,15 +174,14 @@ function s.initial_effect(c)
 	local e2=Effect.CreateEffect(c)
 	e2:SetDescription(aux.Stringid(id,0))
 	e2:SetType(EFFECT_TYPE_SINGLE+EFFECT_TYPE_TRIGGER_O)
-	e2:SetCode(EVENT_SPSUMMON_SUCCESS)
+	e2:SetCode(EVENT_SUMMON_SUCCESS)
     e2:SetProperty(EFFECT_FLAG_DELAY)
 	e2:SetCountLimit(1,id)
 	e2:SetTarget(s.pltg)
 	e2:SetOperation(s.plop)
 	c:RegisterEffect(e2)
 	local e3=e2:Clone()
-	e3:SetCode(EVENT_DESTROYED)
-	e3:SetCondition(s.plcon)
+	e3:SetCode(EVENT_SPSUMMON_SUCCESS)
 	c:RegisterEffect(e3)
 	--Add 1 "Flandre the Scalet Devil's Sister" or 1 card that mentions it from your Deck to your hand
 	local e4=Effect.CreateEffect(c)
@@ -187,9 +200,6 @@ function s.efilter(e,re)
 	return re:IsActiveType(TYPE_EFFECT)
 end
 --e2/e3 effect code
-function s.plcon(e,tp,eg,ep,ev,re,r,rp)
-	return bit.band(r,REASON_EFFECT)~=0
-end
 function s.plfilter(c,tp)
 	return c:IsCode(53930930) and not c:IsForbidden() and c:CheckUniqueOnField(tp)
 end
