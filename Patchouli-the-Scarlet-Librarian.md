@@ -3,7 +3,7 @@
 <p align="center"><b><u>Patchouli the Scarlet Librarian</u></b><br/>
 <b>Japanese:</b> スカーレット<ruby>司書<rt>ししょ</rt></ruby>パチュリー &middot; <b>Base:</b> スカーレット司書パチュリー &middot; <b>Kana:</b> スカーレットししょパチュリー &middot; <b>Rōmaji:</b> Sukāretto Shisho Pachurī &middot; <b>Translated:</b> Scarlet Librarian Patchouli</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811495.png">
-<img width="300" src="https://i.imgur.com/Gmhtunt.png"></p>
+<img width="300" src="https://i.imgur.com/tiYMoFF.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -20,26 +20,37 @@
 <details open>
 <summary>English</summary>
 
-> 1 non-Link DARK monster<br/>
+> 1 Level 4 or lower DARK monster<br/>
 If this card is Link Summoned: You can send 1 card from your hand to the GY; add 1 "Scarlet" Spell/Trap from your Deck to your hand, except a Quick-Play Spell. If this card is in your GY: You can banish 1 other "Scarlet" monster in your GY; Special Summon this card. You can only use each effect of "Patchouli the Scarlet Librarian" once per turn.
 
 </details>
 <details>
 <summary>Japanese</summary>
 
-> リンクモンスター以外の闇属性モンスター１体<br/>
+> レベル４以下の闇属性モンスター１体<br/>
 このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：このカードがＬ召喚した場合に発動できる、手札を１枚墓地へ送って発動できる。デッキから速攻魔法カード以外の「スカーレット」魔法・罠カード１枚を手札に加える。②：このカードが墓地に存在する場合、自分の墓地から他の「スカーレット」モンスター１枚を除外して発動できる。このカードを特殊召喚する。
 
 </details>
 
-### Alternate Artworks
+### Gallery
 <details>
-<summary>Click to show</summary>
+<summary>English</summary>
 <br/>
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811495.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811496.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811497.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811498.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811499.png">
+</details>
+
+<details>
+<summary>Japanese</summary>
+<br/>
+<img width="150" src="https://i.imgur.com/tiYMoFF.png">
+<img width="150" src="https://i.imgur.com/u4fYO63.png">
+<img width="150" src="https://i.imgur.com/FUO3vUH.png">
+<img width="150" src="https://i.imgur.com/rt0121c.png">
+<img width="150" src="https://i.imgur.com/yoDQzJz.png">
 </details>
 
 ### Effect search categories
@@ -50,7 +61,7 @@ If this card is Link Summoned: You can send 1 card from your hand to the GY; add
 
 ```lua
 --Patchouli the Scarlet Librarian
---スカーレット司書パチュリー
+--スカーレット司書 パチュリー
 local s,id=GetID()
 function s.initial_effect(c)
 	c:EnableReviveLimit()
@@ -85,7 +96,7 @@ end
 s.listed_series={0x322}
 --Material check
 function s.matfilter(c,lc,sumtype,tp)
-	return c:IsAttribute(ATTRIBUTE_DARK,lc,sumtype,tp) and not c:IsType(TYPE_LINK,lc,sumtype,tp)
+	return c:IsLevelBelow(4) and c:IsAttribute(ATTRIBUTE_DARK,lc,sumtype,tp)
 end
 --e1 effect code
 function s.thcon(e,tp,eg,ep,ev,re,r,rp)
@@ -144,7 +155,7 @@ end
 
 ```lua
 --Patchouli, the Scarlet Librarian
---スカーレット司書パチュリー
+--スカーレット司書 パチュリー
 local s,id,o=GetID()
 function s.initial_effect(c)
 	aux.AddCodeList(c,47811495)
@@ -179,7 +190,7 @@ function s.initial_effect(c)
 end
 --Material check
 function s.matfilter(c)
-	return c:IsAttribute(ATTRIBUTE_DARK) and not c:IsType(TYPE_LINK)
+	return c:IsLevelBelow(4) and c:IsAttribute(ATTRIBUTE_DARK)
 end
 --e1 effect code
 function s.thcon(e,tp,eg,ep,ev,re,r,rp)
