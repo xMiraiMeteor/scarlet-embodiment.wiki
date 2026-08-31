@@ -1,7 +1,7 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Patchouli the Scarlet Librarian</u></b><br/>
-<b>Japanese:</b> スカーレット<ruby>司書<rt>ししょ</rt></ruby>パチュリー &middot; <b>Base:</b> スカーレット司書パチュリー &middot; <b>Kana:</b> スカーレットししょパチュリー &middot; <b>Rōmaji:</b> Sukāretto Shisho Pachurī &middot; <b>Translated:</b> Scarlet Librarian Patchouli</p>
+<b>Japanese:</b> スカーレット<ruby>司書<rt>ししょ</rt></ruby> パチュリー &middot; <b>Base:</b> スカーレット司書 パチュリー &middot; <b>Kana:</b> スカーレットししょ パチュリー &middot; <b>Rōmaji:</b> Sukāretto Shisho Pachurī &middot; <b>Translated:</b> Scarlet Librarian Patchouli</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811495.png">
 <img width="300" src="https://i.imgur.com/tiYMoFF.png"></p>
 <table align="center">
