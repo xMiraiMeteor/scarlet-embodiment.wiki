@@ -1,9 +1,9 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Sakuya the Maid of the Scarlet Devil</u></b><br/>
-<b>Japanese:</b> スカーレット悪魔のメイド<ruby>咲<rt>さく</rt></ruby><ruby>夜<rt>や</rt></ruby> &middot; <b>Base:</b> スカーレット悪魔のメイド咲夜 &middot; <b>Kana:</b> スカーレット悪魔のメイドさくや &middot; <b>Rōmaji:</b> Sukāretto Akuma no Meido Sakuya &middot; <b>Translated:</b> Scarlet Devil Maid Sakuya</p>
+<b>Japanese:</b> スカーレット悪魔のメイド <ruby>咲<rt>さく</rt></ruby><ruby>夜<rt>や</rt></ruby> &middot; <b>Base:</b> スカーレット悪魔のメイド 咲夜 &middot; <b>Kana:</b> スカーレット悪魔のメイド さくや &middot; <b>Rōmaji:</b> Sukāretto Akuma no Meido Sakuya &middot; <b>Translated:</b> Scarlet Devil Maid Sakuya</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140333.png">
-<img width="300" src="https://i.imgur.com/5TVXUg0.png"></p>
+<img width="300" src="https://i.imgur.com/DrMtMTf.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -32,14 +32,27 @@ When your opponent activates a card or effect while you control a Zombie monster
 
 </details>
 
-### Alternate Artworks
+### Gallery
 <details>
-<summary>Click to show</summary>
+<summary>English</summary>
 <br/>
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140333.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140334.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140335.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140336.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140337.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140338.png">
+</details>
+
+<details>
+<summary>Japanese</summary>
+<br/>
+<img width="150" src="https://i.imgur.com/DrMtMTf.png">
+<img width="150" src="https://i.imgur.com/JaIITg6.png">
+<img width="150" src="https://i.imgur.com/C0I6OPK.png">
+<img width="150" src="https://i.imgur.com/DHPQ902.png">
+<img width="150" src="https://i.imgur.com/0jRZ2hF.png">
+<img width="150" src="https://i.imgur.com/Ry1KMmY.png">
 </details>
 
 ### Effect search categories
@@ -50,7 +63,7 @@ When your opponent activates a card or effect while you control a Zombie monster
 
 ```lua
 --Sakuya the Maid of the Scarlet Devil
---スカーレット悪魔のメイド咲夜
+--スカーレット悪魔のメイド 咲夜
 local s,id=GetID()
 function s.initial_effect(c)
 	c:EnableReviveLimit()
@@ -130,7 +143,7 @@ end
 
 ```lua
 --Sakuya the Maid of the Scarlet Devil
---スカーレット悪魔のメイド咲夜
+--スカーレット悪魔のメイド 咲夜
 local s,id,o=GetID()
 function s.initial_effect(c)
 	c:EnableReviveLimit()
@@ -225,9 +238,10 @@ end
 
 ## Miscellaneous
 ### Artwork sources
-- Standard artwork: [https://www.pixiv.net/en/artworks/39142971)
+- Standard artwork: [https://www.pixiv.net/en/artworks/39142971](https://www.pixiv.net/en/artworks/39142971)
 - Alternate artwork 1, including the Extended Art variant: [From: Touhou Gensou Eclipse](https://danbooru.donmai.us/posts/10140228)
 - Alternate artwork 2, including the Extended Art variant: [From: Touhou Gensou Eclipse](https://danbooru.donmai.us/posts/10140257)
+- Alternate artwork 3: [https://www.pixiv.net/en/artworks/105287025](https://www.pixiv.net/en/artworks/105287025)
 
 ### Original version
 <img width="300" src="https://i.imgur.com/1yFFwK2.png">
