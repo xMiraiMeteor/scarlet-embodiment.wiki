@@ -1,9 +1,9 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Remilia the Eternal Young Scarlet Moon</u></b><br/>
-<b>Japanese:</b> <ruby>永<rt>えい</rt></ruby><ruby>遠<rt>えん</rt></ruby>のスカーレット<ruby>幼<rt>おさな</rt></ruby>き月レミリア &middot; <b>Base:</b> 永遠のスカーレット幼き月レミリア &middot; <b>Kana:</b> えいえんのスカーレットおさなき月レミリア &middot; <b>Rōmaji:</b> Eien no Sukāretto Osanaki Tsuki Remiria &middot; <b>Translated:</b> Eternal Scarlet Young Moon Remilia</p>
+<b>Japanese:</b> <ruby>永<rt>えい</rt></ruby><ruby>遠<rt>えん</rt></ruby>のスカーレット<ruby>幼<rt>おさな</rt></ruby>き月 レミリア &middot; <b>Base:</b> 永遠のスカーレット幼き月 レミリア &middot; <b>Kana:</b> えいえんのスカーレットおさなき月 レミリア &middot; <b>Rōmaji:</b> Eien no Sukāretto Osanaki Tsuki Remiria &middot; <b>Translated:</b> Eternal Scarlet Young Moon Remilia</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19053430.png">
-<img width="300" src="https://i.imgur.com/3OV6NDk.png"></p>
+<img width="300" src="https://i.imgur.com/KuXjfiw.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -27,18 +27,28 @@ Must be either Fusion Summoned, or Special Summoned (from your Extra Deck) durin
 <details>
 <summary>Japanese</summary>
 
-> 「スカーレット悪魔レミリア」 + 闇属性モンスター<br/>
-「永遠のスカーレット幼き月レミリア」は１ターンに１度、融合召喚及び以下の方法でのみ特殊召喚できる。●闇属性モンスターの効果が発動したターン、自分フィールドのレベル７以上のアンデット族・闇属性モンスター１体を除外した場合にＥＸデッキから特殊召喚できる。①：このカードのカード名は、フィールド・墓地に存在する限り「スカーレット悪魔レミリア」として扱う。②：このカードが特殊召喚した場合に発動できる。デッキから「スカーレット」カード１枚を手札に加える。③：このカードが守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ相手に戦闘ダメージを与える。
+> 「スカーレット悪魔 レミリア」 + 闇属性モンスター<br/>
+「永遠のスカーレット幼き月 レミリア」は１ターンに１度、融合召喚及び以下の方法でのみ特殊召喚できる。●闇属性モンスターの効果が発動したターン、自分フィールドのレベル７以上のアンデット族・闇属性モンスター１体を除外した場合にＥＸデッキから特殊召喚できる。①：このカードのカード名は、フィールド・墓地に存在する限り「スカーレット悪魔 レミリア」として扱う。②：このカードが特殊召喚した場合に発動できる。デッキから「スカーレット」カード１枚を手札に加える。③：このカードが守備表示モンスターを攻撃した場合、その守備力を攻撃力が超えた分だけ相手に戦闘ダメージを与える。
 
 </details>
 
-### Alternate Artworks
+### Gallery
 <details>
-<summary>Click to show</summary>
+<summary>English</summary>
 <br/>
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19053430.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19053431.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19053432.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19053433.png">
+</details>
+
+<details>
+<summary>Japanese</summary>
+<br/>
+<img width="150" src="https://i.imgur.com/KuXjfiw.png">
+<img width="150" src="https://i.imgur.com/V0GGTZ1.png">
+<img width="150" src="https://i.imgur.com/qFXLBBv.png">
+<img width="150" src="https://i.imgur.com/qmNMf2q.png">
 </details>
 
 ### Effect search categories
@@ -49,7 +59,7 @@ Must be either Fusion Summoned, or Special Summoned (from your Extra Deck) durin
 
 ```lua
 --Remilia the Eternal Young Scarlet Moon
---永遠のスカーレット幼き月レミリア
+--永遠のスカーレット幼き月 レミリア
 local s,id=GetID()
 function s.initial_effect(c)
 	c:EnableReviveLimit()
@@ -172,7 +182,7 @@ end
 
 ```lua
 --Remilia the Eternal Young Scarlet Moon
---永遠のスカーレット幼き月レミリア
+--永遠のスカーレット幼き月 レミリア
 local s,id,o=GetID()
 function s.initial_effect(c)
 	aux.AddCodeList(c,11091144) --"Remilia the Scarlet Devil"
