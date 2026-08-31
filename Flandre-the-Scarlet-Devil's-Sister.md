@@ -1,9 +1,9 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Flandre the Scarlet Devil's Sister</u></b><br/>
-<b>Japanese:</b> スカーレット<ruby>悪<rt>あく</rt></ruby><ruby>魔<rt>ま</rt></ruby>の<ruby>妹<rt>いもうと</rt></ruby>フランドール &middot; <b>Base:</b> スカーレット悪魔の妹フランドール &middot; <b>Kana:</b> スカーレットあくまのいもうとフランドール &middot; <b>Rōmaji:</b> Sukāretto Akuma no Imōto Furandōru &middot; <b>Translated:</b> Scarlet Devil's Younger Sister Flandre</p>
+<b>Japanese:</b> スカーレット<ruby>悪<rt>あく</rt></ruby><ruby>魔<rt>ま</rt></ruby>の<ruby>妹<rt>いもうと</rt></ruby> フランドール &middot; <b>Base:</b> スカーレット悪魔の妹 フランドール &middot; <b>Kana:</b> スカーレットあくまのいもうと フランドール &middot; <b>Rōmaji:</b> Sukāretto Akuma no Imōto Furandōru &middot; <b>Translated:</b> Scarlet Devil's Younger Sister Flandre</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/89155913.png">
-<img width="300" src="https://i.imgur.com/SmjWrHk.png"></p>
+<img width="300" src="https://i.imgur.com/rH6VuWZ.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -26,14 +26,15 @@
 <details>
 <summary>Japanese</summary>
 
->このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：「スカーレット」モンスターが表側で除外された場合、除外されている自分のモンスターの中から、「スカーレット悪魔の妹フランドール」以外の除外されている自分の闇属性モンスター2体を対象として発動できる。このカードを手札から特殊召喚し、対象のモンスターをデッキに戻す。②：自分・相手のメインフェイズに、自分の墓地の「スカーレット」族速攻魔法カード１体を除外して発動できる。フィールドの他のモンスターを全て破壊する。③：このカードはモンスターゾーンに存在する限り、魔法・罠カードの効果では破壊されない。
+>このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：「スカーレット」モンスターが表側で除外された場合、除外されている自分のモンスターの中から、「スカーレット悪魔の妹 フランドール」以外の除外されている自分の闇属性モンスター2体を対象として発動できる。このカードを手札から特殊召喚し、対象のモンスターをデッキに戻す。②：自分・相手のメインフェイズに、自分の墓地の「スカーレット」族速攻魔法カード１体を除外して発動できる。フィールドの他のモンスターを全て破壊する。③：このカードはモンスターゾーンに存在する限り、魔法・罠カードの効果では破壊されない。
 
 </details>
 
-### Alternate Artworks
+### Gallery
 <details>
-<summary>Click to show</summary>
+<summary>English</summary>
 <br/>
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/89155913.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/89155914.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/89155915.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/89155916.png">
@@ -45,6 +46,21 @@
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/89155922.png">
 </details>
 
+<details>
+<summary>Japanese</summary>
+<br/>
+<img width="150" src="https://i.imgur.com/rH6VuWZ.png">
+<img width="150" src="https://i.imgur.com/XtroBjk.png">
+<img width="150" src="https://i.imgur.com/O04IfQT.png">
+<img width="150" src="https://i.imgur.com/pdJRigg.png">
+<img width="150" src="https://i.imgur.com/ZNp8Hhx.png">
+<img width="150" src="https://i.imgur.com/6E4HHSX.png">
+<img width="150" src="https://i.imgur.com/rL5YeXn.png">
+<img width="150" src="https://i.imgur.com/6E4HHSX.png">
+<img width="150" src="https://i.imgur.com/H4Ypc24.png">
+<img width="150" src="https://i.imgur.com/GORX1Ks.png">
+</details>
+
 ### Effect search categories
 - Destroy Monster &middot; Send to Deck &middot; Special Summon
 
@@ -54,7 +70,7 @@
 
 ```lua
 --Flandre the Scarlet Devil's Sister
---スカーレット悪魔の妹フランドール
+--スカーレット悪魔の妹 フランドール
 local s,id=GetID()
 function s.initial_effect(c)
 	--Cannot be destroyed by Spell/Trap effects
@@ -156,7 +172,7 @@ end
 
 ```lua
 --Flandre the Scarlet Devil's Sister
---スカーレット悪魔の妹フランドール
+--スカーレット悪魔の妹 フランドール
 local s,id,o=GetID()
 function s.initial_effect(c)
 	aux.AddCodeList(c,89155913) --"Flandre the Scarlet Devil's Sister"
