@@ -3,7 +3,7 @@
 <p align="center"><b><u>Taboo "Four of a Kind"</u></b><br/>
 <b>Japanese:</b> <ruby>禁忌<rt>きんき</rt></ruby>「フォーオブアカインド」 &middot; <b>Base:</b> 禁忌「フォーオブアカインド」 &middot; <b>Kana:</b> きんき「フォーオブアカインド」 &middot; <b>Rōmaji:</b> Kinki "Fōobuakaindo" &middot; <b>Translated:</b> Taboo "Four of a Kind"</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/74085844.png">
-<img width="300" src="https://i.imgur.com/PUvgdFv.png"></p>
+<img width="300" src="https://i.imgur.com/Bp9QwOS.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
@@ -24,7 +24,7 @@ If you control "Flandre the Scarlet Devil's Sister": Special Summon 3 "Flandre S
 <details>
 <summary>Japanese</summary>
 
-> このカードはルール上「スカーレット」カードとしても扱う。このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドに「スカーレット悪魔の{妹|いもうと}フランドール」が存在する場合に発動できる。自分フィールドに「フランドール・スカーレット・トークン」（アンデット族・闇・星6・攻／守2６００）３体を守備表示で特殊召喚する。このカードの発動後、ターン終了時まで自分は闇属性モンスターしかＥＸデッキから特殊召喚できない。自分フィールドのトークンは融合素材できずエンドフェイズに破壊される。
+> このカードはルール上「スカーレット」カードとしても扱う。このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドに「スカーレット悪魔の妹 フランドール」が存在する場合に発動できる。自分フィールドに「フランドールスカーレットトークン」（アンデット族・闇・星6・攻／守2６００）３体を守備表示で特殊召喚する。このカードの発動後、ターン終了時まで自分は闇属性モンスターしかＥＸデッキから特殊召喚できない。自分フィールドのトークンは融合素材できずエンドフェイズに破壊される。
 
 </details>
 
