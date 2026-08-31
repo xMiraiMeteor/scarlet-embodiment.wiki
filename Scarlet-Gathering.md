@@ -3,7 +3,7 @@
 <p align="center"><b><u>Scarlet Gathering</u></b><br/>
 <b>Japanese:</b> スカーレットギャザリング &middot; <b>Rōmaji:</b> Sukāretto Gyazaringu &middot; <b>Translated:</b> Scarlet Gathering</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/95427570.png">
-<img width="300" src="https://i.imgur.com/SMEfKQh.png"></p>
+<img width="300" src="https://i.imgur.com/XfiICF1.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
@@ -23,7 +23,7 @@
 <details>
 <summary>Japanese</summary>
 
-> このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：「スカーレト・ギャザリング」を除く、手札・デッキから「スカーレット」魔法・罠カード１体を墓地へ送り。デッキからアンデット族以外の「スカーレット」モンスター１体を特殊召喚する。このカードの発動後、ターン終了時まで自分は闇属性モンスターしかＥＸデッキから特殊召喚できない。②：このターンに墓地へ送られていないこのカードを墓地から除外し、自分の墓地・除外状態の「スカーレット」モンスター１体を対象として発動できる。そのカードを手札に加える。
+> このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：「スカーレトギャザリング」を除く、手札・デッキから「スカーレット」魔法・罠カード１体を墓地へ送り。デッキからアンデット族以外の「スカーレット」モンスター１体を特殊召喚する。このカードの発動後、ターン終了時まで自分は闇属性モンスターしかＥＸデッキから特殊召喚できない。②：このターンに墓地へ送られていないこのカードを墓地から除外し、自分の墓地・除外状態の「スカーレット」モンスター１体を対象として発動できる。そのカードを手札に加える。
 
 </details>
 
