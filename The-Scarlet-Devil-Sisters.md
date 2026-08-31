@@ -1,9 +1,9 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>The Scarlet Devil Sisters</u></b><br/>
-<b>Japanese:</b> スカーレット・デビル・シスターズ &middot; <b>Rōmaji:</b> Sukāretto Debiru Shisutāzu &middot; <b>Translated:</b> Scarlet Devil Sisters</p>
+<b>Japanese:</b> スカーレットデビルシスターズ &middot; <b>Rōmaji:</b> Sukāretto Debiru Shisutāzu &middot; <b>Translated:</b> Scarlet Devil Sisters</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/42042191.png">
-<img width="300" src="https://i.imgur.com/ZCzzxns.png"></p>
+<img width="300" src="https://i.imgur.com/ELKDsgI.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -27,18 +27,28 @@ Must first be Fusion Summoned. While you control this Fusion Summoned card, any 
 <details>
 <summary>Japanese</summary>
 
-> 「スカーレット悪魔レミリア」 か 「スカーレット悪魔の妹フランドール」 + 闇属性モンスター×２<br/>
-このカードは融合召喚でのみＥＸデッキから特殊召喚できる。このカード名の②③の効果は１ターンに１度しか使用できない。①：融合召喚したこのカードがモンスターゾーンに存在する限り、お互いの手札・フィールドから墓地へ送られるモンスターは墓地へは行かず除外される。②：「スカーレット悪魔の妹フランドール」を素材としてこのカードが融合召喚に成功した場合に発動できる。相手フィールドのモンスターを全て破壊する。③：このカードがフィールドから墓地へ送られた場合、「スカーレット・デビル・シスターズ」以外の自分の墓地・除外状態の「スカーレット」モンスターを２体まで対象として発動できる。そのモンスターを特殊召喚する。
+> 「スカーレット悪魔 レミリア」 か 「スカーレット悪魔の妹 フランドール」 + 闇属性モンスター×２<br/>
+このカードは融合召喚でのみＥＸデッキから特殊召喚できる。このカード名の②③の効果は１ターンに１度しか使用できない。①：融合召喚したこのカードがモンスターゾーンに存在する限り、お互いの手札・フィールドから墓地へ送られるモンスターは墓地へは行かず除外される。②：「スカーレット悪魔の妹 フランドール」を素材としてこのカードが融合召喚に成功した場合に発動できる。相手フィールドのモンスターを全て破壊する。③：このカードがフィールドから墓地へ送られた場合、「スカーレットデビルシスターズ」以外の自分の墓地・除外状態の「スカーレット」モンスターを２体まで対象として発動できる。そのモンスターを特殊召喚する。
 
 </details>
 
-### Alternate Artworks
+### Gallery
 <details>
-<summary>Click to show</summary>
+<summary>English</summary>
 <br/>
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/42042191.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/42042192.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/42042193.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/42042194.png">
+</details>
+
+<details>
+<summary>Japanese</summary>
+<br/>
+<img width="150" src="https://i.imgur.com/ELKDsgI.png">
+<img width="150" src="https://i.imgur.com/mGgDwuD.png">
+<img width="150" src="https://i.imgur.com/GW6fpPK.png">
+<img width="150" src="https://i.imgur.com/ynGq7Ps.png">
 </details>
 
 ### Effect search categories
@@ -49,7 +59,7 @@ Must first be Fusion Summoned. While you control this Fusion Summoned card, any 
 
 ```lua
 --The Scarlet Devil Sisters
---スカーレット・デビル・シスターズ
+--スカーレットデビルシスターズ
 local s,id=GetID()
 function s.initial_effect(c)
 	c:EnableReviveLimit()
@@ -165,7 +175,7 @@ end
 
 ```lua
 --The Scarlet Devil Sisters
---スカーレット・デビル・シスターズ
+--スカーレットデビルシスターズ
 local s,id,o=GetID()
 function s.initial_effect(c)
 	aux.AddCodeList(c,11091144,89155913,42091144) --"Remilia the Scarlet Devil", "Flandre the Scarlet Devil's Sister", "The Scarlet Devil Sisters"
