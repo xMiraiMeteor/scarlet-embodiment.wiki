@@ -1,9 +1,9 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Sakuya the Scarlet Maid</u></b><br/>
-<b>Japanese:</b> スカーレットメイド<ruby>咲<rt>さく</rt></ruby><ruby>夜<rt>や</rt></ruby> &middot; <b>Base:</b> スカーレットメイド咲夜 &middot; <b>Kana:</b> スカーレットメイドさくや &middot; <b>Rōmaji:</b> Sukāretto Meido Sakuya &middot; <b>Translated:</b> Scarlet Maid Sakuya</p>
+<b>Japanese:</b> スカーレットメイド <ruby>咲<rt>さく</rt></ruby><ruby>夜<rt>や</rt></ruby> &middot; <b>Base:</b> スカーレットメイド 咲夜 &middot; <b>Kana:</b> スカーレットメイド さくや &middot; <b>Rōmaji:</b> Sukāretto Meido Sakuya &middot; <b>Translated:</b> Scarlet Maid Sakuya</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/30773363.png">
-<img width="300" src="https://i.imgur.com/NjwSLy9.png"></p>
+<img width="300" src="https://i.imgur.com/68E3dtK.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -32,14 +32,25 @@ You can Tribute this card; Special Summon 1 Zombie "Scarlet" monster from your h
 
 </details>
 
-### Alternate Artworks
+### Gallery
 <details>
-<summary>Click to show</summary>
+<summary>English</summary>
 <br/>
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/30773363.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/30773364.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/30773365.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/30773366.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/30773367.png">
+</details>
+
+<details>
+<summary>Japanese</summary>
+<br/>
+<img width="150" src="https://i.imgur.com/68E3dtK.png">
+<img width="150" src="https://i.imgur.com/IpFohNG.png">
+<img width="150" src="https://i.imgur.com/2SemznR.png">
+<img width="150" src="https://i.imgur.com/0tBlTTI.png">
+<img width="150" src="https://i.imgur.com/GeHJTvq.png">
 </details>
 
 ### Effect search categories
@@ -50,7 +61,7 @@ You can Tribute this card; Special Summon 1 Zombie "Scarlet" monster from your h
 
 ```lua
 --Sakuya the Scarlet Maid
---スカーレットメイド咲夜
+--スカーレットメイド 咲夜
 local s,id=GetID()
 function s.initial_effect(c)
 	c:EnableReviveLimit()
@@ -158,7 +169,7 @@ end
 
 ```lua
 --Sakuya the Scarlet Maid
---スカーレットメイド咲夜
+--スカーレットメイド 咲夜
 local s,id,o=GetID()
 function s.initial_effect(c)
 	c:EnableReviveLimit()
