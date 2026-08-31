@@ -1,9 +1,9 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Hong Meiling the Scarlet Gatekeeper</u></b><br/>
-<b>Japanese:</b> スカーレット<ruby>門<rt>もん</rt></ruby><ruby>番<rt>ばん</rt></ruby><ruby>紅<rt>ホン</rt></ruby><ruby>美<rt>メイ</rt></ruby><ruby>鈴<rt>リン</rt></ruby> &middot; <b>Base:</b> スカーレット門番紅美鈴 &middot; <b>Kana:</b> スカーレットもんばんホンメイリン &middot; <b>Rōmaji:</b> Sukāretto Monban Hon Meirin &middot; <b>Translated:</b> Scarlet Gatekeeper Hong Meiling</p>
+<b>Japanese:</b> スカーレット<ruby>門<rt>もん</rt></ruby><ruby>番<rt>ばん</rt></ruby> <ruby>紅<rt>ホン</rt></ruby><ruby>美<rt>メイ</rt></ruby><ruby>鈴<rt>リン</rt></ruby> &middot; <b>Base:</b> スカーレット門番 紅美鈴 &middot; <b>Kana:</b> スカーレットもんばん ホンメイリン &middot; <b>Rōmaji:</b> Sukāretto Monban Hon Meirin &middot; <b>Translated:</b> Scarlet Gatekeeper Hong Meiling</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/87871952.png">
-<img width="300" src="https://i.imgur.com/8a7mlCZ.png"></p>
+<img width="300" src="https://i.imgur.com/brk7poc.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -26,17 +26,27 @@
 <details>
 <summary>Japanese</summary>
 
->このカード名の②③の効果はそれぞれ１ターンに１度しか使用できない。①：このカードは直接攻撃できない。②：自分メインフェイズに発動できる。デッキから「スカーレット門番紅美鈴」以外の「スカーレット」モンスター１体を手札に加える。③：自分フィールドの「スカーレット」モンスターが戦闘・効果で破壊される場合、代わりに墓地のこのカードを除外できる。
+>このカード名の②③の効果はそれぞれ１ターンに１度しか使用できない。①：このカードは直接攻撃できない。②：自分メインフェイズに発動できる。デッキから「スカーレット門番 紅美鈴」以外の「スカーレット」モンスター１体を手札に加える。③：自分フィールドの「スカーレット」モンスターが戦闘・効果で破壊される場合、代わりに墓地のこのカードを除外できる。
 
 </details>
 
-### Alternate Artworks
+### Gallery
 <details>
-<summary>Click to show</summary>
+<summary>English</summary>
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871952.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871953.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871954.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871955.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871956.png">
+</details>
+
+<details>
+<summary>Japanese</summary>
+<img width="150" src="https://i.imgur.com/brk7poc.png">
+<img width="150" src="https://i.imgur.com/IybFXCh.png">
+<img width="150" src="https://i.imgur.com/R3RmPLk.png">
+<img width="150" src="https://i.imgur.com/3V1djuI.png">
+<img width="150" src="https://i.imgur.com/d3ZBXo0.png">
 </details>
 
 ### Effect search categories
@@ -48,7 +58,7 @@
 
 ```lua
 --Hong Meiling the Scarlet Gatekeeper
---スカーレット門番紅美鈴
+--スカーレット門番 紅美鈴
 local s,id=GetID()
 function s.initial_effect(c)
 	--Cannot attack directly 
@@ -121,7 +131,7 @@ end
 
 ```lua
 --Hong Meiling the Scarlet Gatekeeper
---スカーレット門番紅美鈴
+--スカーレット門番 紅美鈴
 local s,id,o=GetID()
 function s.initial_effect(c)
     aux.AddCodeList(c,87871952) --"Hong Meiling the Scarlet Gatekeeper"
