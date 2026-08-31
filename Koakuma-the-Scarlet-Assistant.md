@@ -1,9 +1,9 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Koakuma the Scarlet Assistant</u></b><br/>
-<b>Japanese:</b> スカーレットアシスタント<ruby>小<rt>こ</rt></ruby><ruby>悪魔<rt>あくま</rt></ruby> &middot; <b>Base:</b> スカーレットアシスタント小悪魔 &middot; <b>Kana:</b> スカーレットアシスタントこあくま &middot; <b>Rōmaji:</b> Sukāretto Ashisutanto Koakuma &middot; <b>Translated:</b> Scarlet Assistant Little Devil</p>
+<b>Japanese:</b> スカーレットアシスタント <ruby>小<rt>こ</rt></ruby><ruby>悪魔<rt>あくま</rt></ruby> &middot; <b>Base:</b> スカーレットアシスタント 小悪魔 &middot; <b>Kana:</b> スカーレットアシスタント こあくま &middot; <b>Rōmaji:</b> Sukāretto Ashisutanto Koakuma &middot; <b>Translated:</b> Scarlet Assistant Little Devil</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/52362024.png">
-<img width="300" src="https://i.imgur.com/MVXzmTW.png"></p>
+<img width="300" src="https://i.imgur.com/6sq9Vx3.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -26,16 +26,25 @@
 <details>
 <summary>Japanese</summary>
 
->このカード名の、①の方法による特殊召喚は１ターンに１度しかできず、②の効果はそれぞれ１ターンに１度しか使用できない。①：自分フィールドに「スカーレットアシスタント小悪魔」以外の「スカーレット」モンスターが存在する場合、このカードは手札から特殊召喚できる。②：このカードが除外された場合、自分の墓地・除外状態の「スカーレット」魔法・罠カード１枚を対象として発動できる。そのカードをデッキの一番下に戻す。その後、自分は１枚ドローする。
+>このカード名の、①の方法による特殊召喚は１ターンに１度しかできず、②の効果はそれぞれ１ターンに１度しか使用できない。①：自分フィールドに「スカーレットアシスタント 小悪魔」以外の「スカーレット」モンスターが存在する場合、このカードは手札から特殊召喚できる。②：このカードが除外された場合、自分の墓地・除外状態の「スカーレット」魔法・罠カード１枚を対象として発動できる。そのカードをデッキの一番下に戻す。その後、自分は１枚ドローする。
 
 </details>
 
-### Alternate Artworks
+### Gallery
 <details>
-<summary>Click to show</summary>
+<summary>English</summary>
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/52362024.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/52362025.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/52362026.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/52362027.png">
+</details>
+
+<details>
+<summary>English</summary>
+<img width="150" src="https://i.imgur.com/6sq9Vx3.png">
+<img width="150" src="https://i.imgur.com/TB2cAJE.png">
+<img width="150" src="https://i.imgur.com/bL1lNXY.png">
+<img width="150" src="https://i.imgur.com/vW9eSFl.png">
 </details>
 
 ### Effect search categories
@@ -47,7 +56,7 @@
 
 ```lua
 --Koakuma the Scarlet Assistant
---スカーレットアシスタント小悪魔
+--スカーレットアシスタント 小悪魔
 local s,id=GetID()
 function s.initial_effect(c)
     --Special Summon from hand
@@ -112,7 +121,7 @@ end
 
 ```lua
 --Koakuma the Scarlet Assistant
---スカーレットアシスタント小悪魔
+--スカーレットアシスタント 小悪魔
 local s,id,o=GetID()
 function s.initial_effect(c)
 	--Special Summon from hand
