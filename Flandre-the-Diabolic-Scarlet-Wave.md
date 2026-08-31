@@ -26,7 +26,7 @@
 <details>
 <summary>Japanese</summary>
 
-> このカード名の①③の効果はそれぞれ１ターンに１度しか使用できない、自分のフィールドか墓地に「スカーレット悪魔レミリア」が存在する場合にしか発動できない。①：このカードが手札・墓地に存在し、自分フィールドのモンスターが戦闘・効果で破壊された場合に発動できる。このカードを特殊召喚する。②：このカードはモンスターゾーンに存在する限り、カード名を「スカーレット悪魔の妹フランドール」として扱う。③：自分・相手のメインフェイズに、手札・除外状態から「スカーレット」速攻魔法カード１枚をデッキの一番下に戻して発動できる。相手フィールドのモンスター１体を破壊し。
+> このカード名の①③の効果はそれぞれ１ターンに１度しか使用できない、自分のフィールドか墓地に「スカーレット悪魔 レミリア」が存在する場合にしか発動できない。①：このカードが手札・墓地に存在し、自分フィールドのモンスターが戦闘・効果で破壊された場合に発動できる。このカードを特殊召喚する。②：このカードはモンスターゾーンに存在する限り、カード名を「スカーレット悪魔の妹 フランドール」として扱う。③：自分・相手のメインフェイズに、手札・除外状態から「スカーレット」速攻魔法カード１枚をデッキの一番下に戻して発動できる。相手フィールドのモンスター１体を破壊し。
 
 </details>
 
@@ -34,6 +34,7 @@
 <details>
 <summary>English</summary>
 <br/>
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/28071816.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/28071817.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/28071818.png">
 </details>
@@ -41,6 +42,7 @@
 <details>
 <summary>Japanese</summary>
 <br/>
+<img width="150" src="https://i.imgur.com/0Bxnamk.png">
 <img width="150" src="https://i.imgur.com/oIrDPv5.png">
 <img width="150" src="https://i.imgur.com/cQ3Bw6p.png">
 </details>
