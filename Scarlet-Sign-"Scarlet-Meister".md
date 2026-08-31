@@ -18,7 +18,7 @@
 <summary>English</summary>
 
 > If you control "Remilia the Scarlet Devil": Target face-up cards your opponent controls, up to the number of DARK Zombie monsters you control; negate their effects (until the end of this turn), then you can apply this effect.<br>
-● Banish 1 "Scarlet" Quick-Play Spell from your GY, except "Scarlet Sign "Scarlet Meister"", and if you do, destroy 1 of those targeted face-up cards.
+● Banish 1 "Scarlet" Quick-Play Spell from your GY, except "Scarlet Sign "Scarlet Meister"", and if you do, destroy 1 of those targeted face-up cards.<br>
 You can only activate 1 "Scarlet Sign "Scarlet Meister"" per turn.
 
 </details>
