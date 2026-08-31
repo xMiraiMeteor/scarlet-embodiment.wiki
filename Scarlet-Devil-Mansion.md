@@ -3,7 +3,7 @@
 <p align="center"><b><u>Scarlet Devil Mansion</u></b><br/>
 <b>Japanese:</b> <ruby>紅<rt>こう</rt></ruby><ruby>魔<rt>ま</rt></ruby><ruby>館<rt>かん</rt></ruby> &middot; <b>Base:</b> 紅魔館 &middot; <b>Kana:</b> こうまかん <b>Rōmaji:</b> Koumakan &middot; <b>Translated:</b> Scarlet Devil Mansion</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/74647294.png">
-<img width="300" src="https://i.imgur.com/bmdCV7q.png"></p>
+<img width="300" src="https://i.imgur.com/sqxTnW8.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
@@ -17,13 +17,13 @@
 <details open>
 <summary>English</summary>
 
-> When this card is activated: You can add 1 "Scarlet" Quick-Play Spell from your Deck or banishment to your hand. While you control a face-up Level 7 or higher DARK Zombie monster, Set Spells/Traps you control cannot be destroyed by card effects. If a face-up DARK monster you control is destroyed by battle, or leaves the field because of an opponent's card effect: You can target 1 "Scarlet" monster in your GY or banishment; Special Summon it, ignoring its Summoning conditions. You can only use this effect of "Scarlet Devil Mansion" once per turn. You can only activate 1 "Scarlet Devil Mansion" per turn.
+> When this card is activated: You can add 1 "Scarlet" Quick-Play Spell from your Deck or banishment to your hand. While you control a face-up Level 7 or higher DARK Zombie monster, Set Spells/Traps you control cannot be destroyed by card effects. If a face-up DARK monster(s) you control is destroyed by battle or card effect: You can target 1 "Scarlet" monster in your GY or banishment; Special Summon it, ignoring its Summoning conditions. You can only use this effect of "Scarlet Devil Mansion" once per turn. You can only activate 1 "Scarlet Devil Mansion" per turn.
 
 </details>
 <details>
 <summary>Japanese</summary>
 
-> このカード名はルール上「スカーレット」カードとしても扱う。このカード名のカードは１ターンに１枚しか発動できない、このカード名の③の効果はそれぞれ１ターンに１度しか使用できない。①：このカードの発動時の効果処理として、自分のデッキ・除外状態の「スカーレット」速攻魔法カード１枚を手札に加える事ができる。②：自分フィールドにの表側表示のレベル７以上のアンデット族・闇属性モンスターが存在する場合、自分フィールドの裏側表示魔法・罠カードは効果では破壊されない。③：自分フィールドの表側表示の闇属性モンスターが相手の効果でフィールドから離れた場合、または戦闘で破壊された場合、自分の墓地・除外状態の「スカーレット」モンスター１体を対象として発動できる。そのモンスターを召喚条件を無視して特殊召喚する。
+> このカード名はルール上「スカーレット」カードとしても扱う。このカード名のカードは１ターンに１枚しか発動できない、このカード名の③の効果はそれぞれ１ターンに１度しか使用できない。①：このカードの発動時の効果処理として、自分のデッキ・除外状態の「スカーレット」速攻魔法カード１枚を手札に加える事ができる。②：自分フィールドにの表側表示のレベル７以上のアンデット族・闇属性モンスターが存在する場合、自分フィールドの裏側表示魔法・罠カードは効果では破壊されない。③：自分フィールドの表側表示の闇属性モンスターが戦闘・効果で破壊された場合、自分の墓地・除外状態の「スカーレット」モンスター１体を対象として発動できる。そのモンスターを召喚条件を無視して特殊召喚する。
 
 </details>
 
@@ -63,7 +63,7 @@ function s.initial_effect(c)
 	local e3=Effect.CreateEffect(c)
 	e3:SetDescription(aux.Stringid(id,1))
 	e3:SetType(EFFECT_TYPE_FIELD+EFFECT_TYPE_TRIGGER_O)
-	e3:SetCode(EVENT_LEAVE_FIELD)
+	e3:SetCode(EVENT_DESTROYED)
 	e3:SetProperty(EFFECT_FLAG_DAMAGE_STEP+EFFECT_FLAG_DELAY+EFFECT_FLAG_CARD_TARGET)
 	e3:SetRange(LOCATION_FZONE)
 	e3:SetCountLimit(1)
@@ -101,10 +101,11 @@ function s.indtg(e,c)
     return c:IsSpellTrap() and c:IsFacedown()
 end
 --e3 effect code
-function s.spcfilter(c,tp,rp)
+function s.spcfilter(c,tp)
     --DARK monster
-	return c:IsPreviousPosition(POS_FACEUP) and c:IsPreviousControler(tp) and c:GetPreviousAttributeOnField()&ATTRIBUTE_DARK~=0
-		and (c:IsReason(REASON_BATTLE) or (rp~=tp and c:IsReason(REASON_EFFECT)))
+	return c:GetPreviousControler()==tp and c:IsPreviousLocation(LOCATION_MZONE) and c:IsReason(REASON_DESTROY)
+		and (c:IsReason(REASON_BATTLE) or c:IsReason(REASON_EFFECT))
+		and c:IsAttribute(ATTRIBUTE_DARK) and c:IsPreviousPosition(POS_FACEUP)
 end
 function s.spcon(e,tp,eg,ep,ev,re,r,rp)
 	return eg:IsExists(s.spcfilter,1,nil,tp,rp)
@@ -163,7 +164,7 @@ function s.initial_effect(c)
 	e3:SetDescription(aux.Stringid(id,1))
 	e3:SetCategory(CATEGORY_SPECIAL_SUMMON)
 	e3:SetType(EFFECT_TYPE_FIELD+EFFECT_TYPE_TRIGGER_O)
-	e3:SetCode(EVENT_LEAVE_FIELD)
+	e3:SetCode(EVENT_DESTROYED)
 	e3:SetProperty(EFFECT_FLAG_DAMAGE_STEP+EFFECT_FLAG_DELAY+EFFECT_FLAG_CARD_TARGET)
 	e3:SetRange(LOCATION_FZONE)
 	e3:SetCountLimit(1,id)
@@ -198,10 +199,11 @@ function s.indtg(e,c)
 	return c:IsType(TYPE_SPELL+TYPE_TRAP) and c:IsFacedown()
 end
 --e3 effect code
-function s.spcfilter(c,tp,rp)
+function s.spcfilter(c,tp)
 	--DARK monster
-	return c:IsPreviousPosition(POS_FACEUP) and c:IsPreviousControler(tp) and bit.band(c:GetPreviousAttributeOnField(),ATTRIBUTE_DARK)~=0
-		and (c:IsReason(REASON_BATTLE) or (rp==1-tp and c:IsReason(REASON_EFFECT)))
+    return c:IsPreviousPosition(POS_FACEUP) and c:IsPreviousControler(tp)
+        and bit.band(c:GetPreviousAttributeOnField(),ATTRIBUTE_DARK)~=0
+        and c:IsReason(REASON_BATTLE+REASON_EFFECT) and c:IsPreviousLocation(LOCATION_MZONE)
 end
 function s.spcon(e,tp,eg,ep,ev,re,r,rp)
 	return eg:IsExists(s.spcfilter,1,nil,tp,rp)
