@@ -1,9 +1,9 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Embodiment of Scarlet Devil</u></b><br/>
-<b>Japanese:</b> <ruby>Embodiment of Scarlet Devil<rt>エンボディメント・オブ・スカーレット・デビル</rt></ruby> &middot; <b>Base:</b> Embodiment of Scarlet Devil &middot; <b>Kana:</b> エンボディメント・オブ・スカーレット・デビル  &middot; <b>Furigana rōmaji:</b> Enbodimento Obu Sukāretto Debiru &middot; <b>Furigana translated:</b> Embodiment of Scarlet Devil</p>
+<b>Japanese:</b> <ruby>Embodiment<rt>エンボディメント</rt></ruby> <ruby>of<rt>オブ</rt><ruby> <ruby>Scarlet<rt>スカーレット</rt></ruby> <ruby>Devil<rt>デビル</rt></ruby> &middot; <b>Base:</b> Embodiment of Scarlet Devil &middot; <b>Kana:</b> エンボディメント・オブ・スカーレット・デビル  &middot; <b>Furigana rōmaji:</b> Enbodimento Obu Sukāretto Debiru &middot; <b>Furigana translated:</b> Embodiment of Scarlet Devil</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/53930930.png">
-<img width="300" src="https://i.imgur.com/9HQd081.png"></p>
+<img width="300" src="https://i.imgur.com/Lntr5jV.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Trap_Card">Trap</a> <img src="https://ms.yugipedia.com//2/28/TRAP.svg" width="28"></td></tr>
