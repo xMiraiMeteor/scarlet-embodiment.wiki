@@ -36,6 +36,7 @@ Must be Fusion Summoned. This card's name becomes "Flandre the Scarlet Devil's S
 <details>
 <summary>English</summary>
 <br/>
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/12993025.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/12993026.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/12993027.png">
 </details>
@@ -43,6 +44,7 @@ Must be Fusion Summoned. This card's name becomes "Flandre the Scarlet Devil's S
 <details>
 <summary>Japanese</summary>
 <br/>
+<img width="150" src="https://i.imgur.com/ha9oFZo.png">
 <img width="150" src="https://i.imgur.com/RYSG5j1.png">
 <img width="150" src="https://i.imgur.com/tos4jDQ.png">
 </details>
