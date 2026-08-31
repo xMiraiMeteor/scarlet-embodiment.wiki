@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary>English</summary>
+<summary>Japanese</summary>
 <img width="150" src="https://i.imgur.com/6sq9Vx3.png">
 <img width="150" src="https://i.imgur.com/TB2cAJE.png">
 <img width="150" src="https://i.imgur.com/bL1lNXY.png">
