@@ -3,7 +3,7 @@
 <p align="center"><b><u>Taboo "Kagome, Kagome"</u></b><br/>
 <b>Japanese:</b> <ruby>禁忌<rt>きんき</rt></ruby>「カゴメカゴメ」 &middot; <b>Base:</b> 禁忌「カゴメカゴメ」 &middot; <b>Kana:</b> きんき「カゴメカゴメ」 &middot; <b>Rōmaji:</b> Kinki "Kagomekagome" &middot; <b>Translated:</b> Taboo "Kagome, Kagome"</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/77903043.png">
-<img width="300" src="https://i.imgur.com/U9pvK4G.png"></p>
+<img width="300" src="https://i.imgur.com/KZlGkOJ.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
@@ -24,7 +24,7 @@ If you control "Flandre the Scarlet Devil's Sister": Target up to 2 monsters you
 <details>
 <summary>Japanese</summary>
 
-> このカードはルール上「スカーレット」カードとしても扱う。このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：自分フィールドに「スカーレット悪魔の{妹|いもうと}フランドール」が存在する場合に発動できる。相手フィールドのモンスターを２体まで対象として発動できる。そのカードを持ち主の手札に戻す。その後、相手の手札をランダムに１枚選んで破壊する。②：墓地のこのカードを除外し、相手フィールドのモンスター１体を対象として発動できる。自分フィールドの「スカーレット」モンスターの数×６００ダウンする。
+> このカードはルール上「スカーレット」カードとしても扱う。このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：自分フィールドに「スカーレット悪魔の妹 フランドール」が存在する場合に発動できる。相手フィールドのモンスターを２体まで対象として発動できる。そのカードを持ち主の手札に戻す。その後、相手の手札をランダムに１枚選んで破壊する。②：墓地のこのカードを除外し、相手フィールドのモンスター１体を対象として発動できる。自分フィールドの「スカーレット」モンスターの数×６００ダウンする。
 
 </details>
 
