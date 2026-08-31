@@ -3,7 +3,7 @@
 <p align="center"><b><u>Scarlet Sign "Scarlet "Meister"</u></b><br/>
 <b>Japanese:</b> <ruby>紅<rt>べに</rt></ruby><ruby>符<rt>ふ</rt></ruby>「スカーレットマイスタ」 &middot; <b>Base:</b> 紅符「スカーレットマイスタ」 &middot; <b>Kana:</b> べにふ「スカーレットマイスタ」 &middot; <b>Rōmaji:</b> Kurenai Fu "Sukāretto Maisuta" &middot; <b>Translated:</b> Scarlet Sign "Scarlet Meister"</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/26521740.png">
-<img width="300" src="https://i.imgur.com/xwwJREE.png"></p>
+<img width="300" src="https://i.imgur.com/hBvzZth.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
@@ -25,15 +25,23 @@ You can only activate 1 "Scarlet Sign "Scarlet Meister"" per turn.
 <details>
 <summary>Japanese</summary>
 
-> このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドに「スカーレット悪魔レミリア」が存在する場合に発動できる。自分フィールドのアンデット族・闇属族モンスターの数まで、相手フィールドの表側表示カードを対象として発動できる。そのカードの効果をターン終了時まで無効にする。その後、以下を適用できる。●自分の墓地の「紅符「スカーレットマイスタ」」を除く、「スカーレット」速攻魔法カード１枚を除外し、対象の表側表示カードの内の１枚を破壊する。
+> このカード名のカードは１ターンに１枚しか発動できない。①：自分フィールドに「スカーレット悪魔 レミリア」が存在する場合に発動できる。自分フィールドのアンデット族・闇属族モンスターの数まで、相手フィールドの表側表示カードを対象として発動できる。そのカードの効果をターン終了時まで無効にする。その後、以下を適用できる。●自分の墓地の「紅符「スカーレットマイスタ」」を除く、「スカーレット」速攻魔法カード１枚を除外し、対象の表側表示カードの内の１枚を破壊する。
 
 </details>
 
-### Alternate Artworks
+### Gallery
 <details>
-<summary>Click to show</summary>
+<summary>English</summary>
 <br/>
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/26521740.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/26521741.png">
+</details>
+
+<details>
+<summary>Japanese</summary>
+<br/>
+<img width="150" src="https://i.imgur.com/hBvzZth.png">
+<img width="150" src="https://i.imgur.com/gMJFNaz.png">
 </details>
 
 ### Effect search categories
