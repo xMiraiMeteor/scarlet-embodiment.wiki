@@ -1,9 +1,9 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Scarlet Gathering</u></b><br/>
-<b>Japanese:</b> スカーレット・ギャザリング &middot; <b>Rōmaji:</b> Sukāretto Gyazaringu &middot; <b>Translated:</b> Scarlet Gathering</p>
+<b>Japanese:</b> スカーレットギャザリング &middot; <b>Rōmaji:</b> Sukāretto Gyazaringu &middot; <b>Translated:</b> Scarlet Gathering</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/95427570.png">
-<img width="300" src="https://i.imgur.com/punvDbt.png"></p>
+<img width="300" src="https://i.imgur.com/SMEfKQh.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
@@ -36,7 +36,7 @@
 
 ```lua
 --Scarlet Gathering
---スカーレット・ギャザリングリング
+--スカーレットギャザリングリング
 local s,id=GetID()
 function s.initial_effect(c)
     --Special Summon 1 non-Zombie "Scarlet" monster from your Deck
@@ -133,7 +133,7 @@ end
 
 ```lua
 --Scarlet Gathering
---スカーレット・ギャザリングリング
+--スカーレットギャザリングリング
 local s,id,o=GetID()
 function s.initial_effect(c)
 	aux.AddCodeList(c,95427570) --"Scarlet Gathering"
