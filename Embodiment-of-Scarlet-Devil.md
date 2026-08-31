@@ -17,17 +17,17 @@
 <details open>
 <summary>English</summary>
 
-> Your opponent cannot activate cards and effects in response to the activation of your "Scarlet" Quick-Play Spell Cards. If this face-up card leaves the field: Destroy all monsters you control, and if you do, banish them. You can only use the following effect of "Embodiment of Scarlet Devil" once per turn. You can activate 1 of these effects;
-● Special Summon 1 "Remilia the Scarlet Devil" or "Flandre the Scarlet Devil's Sister" from your GY or banishment.
+> Your opponent cannot activate cards and effects in response to the activation of your "Scarlet" Quick-Play Spell Cards. If this face-up card leaves the field: Destroy all monsters you control, and if you do, banish them. You can only use the following effect of "Embodiment of Scarlet Devil" once per turn. You can activate 1 of these effects;<br>
+● Special Summon 1 "Remilia the Scarlet Devil" or "Flandre the Scarlet Devil's Sister" from your GY or banishment.<br>
 ● Set 1 "Scarlet" Quick-Play Spell from your Deck, with a different name from the cards in your GY and banishment.
 
 </details>
 <details>
 <summary>Japanese</summary>
 
-> このカード名の①の効果は１ターンに１度しか使用できない。①：以下の効果から１つを選択して発動できる。
-●自分の墓地・除外状態から「スカーレット悪魔 レミリア」か「スカーレット悪魔の{妹|いもうと} フランドール」１体を特殊召喚する。
-●同名カードが自分の墓地・除外状態に存在しない、自分のデッキから「スカーレット」速攻魔法カード１枚を自分フィールドにセットする。
+> このカード名の①の効果は１ターンに１度しか使用できない。①：以下の効果から１つを選択して発動できる。<br>
+●自分の墓地・除外状態から「スカーレット悪魔 レミリア」か「スカーレット悪魔の{妹|いもうと} フランドール」１体を特殊召喚する。<br>
+●同名カードが自分の墓地・除外状態に存在しない、自分のデッキから「スカーレット」速攻魔法カード１枚を自分フィールドにセットする。<br>
 ②：自分の「スカーレット」速攻魔法カードの発動に対して、相手は魔法・罠・モンスターの効果を発動できない。③：表側表示のこのカードがフィールドから離れた場合に発動する。自分フィールドのモンスターを全て破壊し除外する。
 
 </details>
