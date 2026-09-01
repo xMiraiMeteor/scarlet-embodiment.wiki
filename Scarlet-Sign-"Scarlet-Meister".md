@@ -3,7 +3,7 @@
 <p align="center"><b><u>Scarlet Sign "Scarlet "Meister"</u></b><br/>
 <b>Japanese:</b> <ruby>紅<rt>べに</rt></ruby><ruby>符<rt>ふ</rt></ruby>「スカーレットマイスタ」 &middot; <b>Base:</b> 紅符「スカーレットマイスタ」 &middot; <b>Kana:</b> べにふ「スカーレットマイスタ」 &middot; <b>Rōmaji:</b> Kurenai Fu "Sukāretto Maisuta" &middot; <b>Translated:</b> Scarlet Sign "Scarlet Meister"</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/26521740.png">
-<img width="300" src="https://i.imgur.com/kgDkz6P.png"></p>
+<img width="300" src="https://i.imgur.com/mx1N7cC.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
@@ -40,7 +40,7 @@ You can only activate 1 "Scarlet Sign "Scarlet Meister"" per turn.
 <details>
 <summary>Japanese</summary>
 <br/>
-<img width="150" src="https://i.imgur.com/kgDkz6P.png">
+<img width="150" src="https://i.imgur.com/mx1N7cC.png">
 <img width="150" src="https://i.imgur.com/1HnGBfp.png">
 </details>
 
