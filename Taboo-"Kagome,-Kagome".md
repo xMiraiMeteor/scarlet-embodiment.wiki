@@ -3,7 +3,7 @@
 <p align="center"><b><u>Taboo "Kagome, Kagome"</u></b><br/>
 <b>Japanese:</b> <ruby>禁忌<rt>きんき</rt></ruby>「カゴメカゴメ」 &middot; <b>Base:</b> 禁忌「カゴメカゴメ」 &middot; <b>Kana:</b> きんき「カゴメカゴメ」 &middot; <b>Rōmaji:</b> Kinki "Kagomekagome" &middot; <b>Translated:</b> Taboo "Kagome, Kagome"</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/77903043.png">
-<img width="300" src="https://i.imgur.com/KZlGkOJ.png"></p>
+<img width="300" src="https://i.imgur.com/rfQ7bvw.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
