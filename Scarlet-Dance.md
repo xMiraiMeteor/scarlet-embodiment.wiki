@@ -1,9 +1,9 @@
 ## General Information
 ### Card details
-<p align="center"><b><u>Scarlet Nights</u></b><br/>
-<b>Japanese:</b> スカーレットナイト &middot; <b>Rōmaji:</b> Sukāretto Naito &middot; <b>Translated:</b> Scarlet Night</p>
+<p align="center"><b><u>Scarlet Dance</u></b><br/>
+<b>Japanese:</b> スカーレットダーンス &middot; <b>Rōmaji:</b> Sukāretto Naito &middot; <b>Translated:</b> Scarlet Night</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19676015.png">
-<img width="300" src="https://i.imgur.com/pietAMF.png"></p>
+<img width="300" src="https://i.imgur.com/jGiqbdq.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
@@ -17,7 +17,7 @@
 <details open>
 <summary>English</summary>
 
-> Fusion Summon 1 DARK Fusion Monster from your Extra Deck, using monsters from your hand or field. If Summoning a "Scarlet" Fusion Monster this way, you can also banish monsters from your GY as material. During your Main Phase: You can banish this card from your GY, then target up to 2 "Scarlet" monsters in your GY and/or banishment; Special Summon them in Defense Position, but their effects are negated. You can only use each effect of "Scarlet Nights" once per turn.
+> Fusion Summon 1 DARK Fusion Monster from your Extra Deck, using monsters from your hand or field. If Summoning a "Scarlet" Fusion Monster this way, you can also banish monsters from your GY as material. During your Main Phase: You can banish this card from your GY, then target up to 2 "Scarlet" monsters in your GY and/or banishment; Special Summon them in Defense Position, but their effects are negated. You can only use each effect of "Scarlet Dance" once per turn.
 
 </details>
 <details>
@@ -34,8 +34,8 @@
 <summary>EDOPro</summary>
 
 ```lua
---Scarlet Nights
---スカーレットナイト
+--Scarlet Dance
+--スカーレットダーンス
 local s,id=GetID()
 function s.initial_effect(c)
     --Fusion Summon 1 DARK Fusion Monster
@@ -134,8 +134,8 @@ end
 <summary>YGOPro/MDPro3</summary>
 
 ```lua
---Scarlet Nights
---スカーレットナイト
+--Scarlet Dance
+--スカーレットダーンス
 local s,id,o=GetID()
 function s.initial_effect(c)
     --Fusion Summon 1 DARK Fusion Monster
