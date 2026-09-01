@@ -1,7 +1,7 @@
 ## General Information
 ### Card details
 <p align="center"><b><u>Scarlet Dance</u></b><br/>
-<b>Japanese:</b> スカーレットダーンス &middot; <b>Rōmaji:</b> Sukāretto ダーンス &middot; <b>Translated:</b> Scarlet Dance</p>
+<b>Japanese:</b> スカーレットダーンス &middot; <b>Rōmaji:</b> Sukāretto Dānsu &middot; <b>Translated:</b> Scarlet Dance</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19676015.png">
 <img width="300" src="https://i.imgur.com/jGiqbdq.png"></p>
 <table align="center">
