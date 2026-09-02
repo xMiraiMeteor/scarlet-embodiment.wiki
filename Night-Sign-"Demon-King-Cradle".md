@@ -3,7 +3,7 @@
 <p align="center"><b><u>Night Sign "Demon King Cradle"</u></b><br/>
 <b>Japanese:</b> <ruby>夜<rt>よる</rt></ruby><ruby>符<rt>ふ</rt></ruby>「デーモンキングクレイドル」 &middot; <b>Base:</b> 夜符「デーモンキングクレイドル」 &middot; <b>Kana:</b> よるふ「デーモンキングクレイドル」 &middot; <b>Rōmaji:</b> Yoru Fu "Dēmon Kingu Kureidoru" &middot; <b>Translated:</b> Night Sign "Demon King Cradle"</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90548405.png">
-<img width="300" src="https://i.imgur.com/c3tRCPa.png"></p>
+<img width="300" src="https://i.imgur.com/yTRdBTw.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
@@ -24,7 +24,7 @@ This activation of this card, or its effects, cannot be negated, nor can its eff
 <details>
 <summary>Japanese</summary>
 
-> このカードはルール上「スカーレット」カードとしても扱う。このカード名の①②の効果はそれぞれ１ターンに１度しか使用できず、その発動と効果は無効化されない。①：自分フィールドに「スカーレット悪魔 レミリア」が存在する場合、相手フィールドの表側表示カード１枚を対象として発動できる。対象のカードの効果を無効にし除外する。このカードの発動後、ターン終了時まで自分は「スカーレット」モンスター以外のフィールドのモンスターの効果を発動できない。②：自分フィールドに「スカーレット悪魔 レミリア」が存在する場合、自分メインフェイズに発動できる。墓地のこのカードを自分フィールドにセットする。
+> このカードはルール上「スカーレット」カードとしても扱う。このカード名の①②の効果はそれぞれ１ターンに１度しか使用できず、その発動と効果は無効化されない。①：自分フィールドに「スカーレット悪魔 レミリア」が存在する場合、相手フィールドの表側表示カード１枚を対象として発動できる。対象のカードの効果を無効にし破壊する。このカードの発動後、ターン終了時まで自分は「スカーレット」モンスター以外のフィールドのモンスターの効果を発動できない。②：自分フィールドに「スカーレット悪魔 レミリア」が存在する場合、自分メインフェイズに発動できる。墓地のこのカードを自分フィールドにセットする。
 
 </details>
 
