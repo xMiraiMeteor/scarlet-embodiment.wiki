@@ -3,8 +3,8 @@ The "Scarlet" archetype is based on the characters of the game "Touhou  Koumakyo
 ## Design
 The archetype currently contains:
 
-- 5 Main Deck Monsters
-- 8 Spell Cards
+- 6 Main Deck Monsters
+- 10 Spell Cards
 - 1 Trap Card
 - 3 Fusion Monsters
 - 1 Synchro Monster
@@ -26,6 +26,7 @@ All members of the archetype are DARK Attribute, and are of varying Types:
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091144.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Remilia-the-Scarlet-Devil">Remilia the Scarlet Devil</a> | Effect Monster | Spell/Trap placer<br/>Field presence<br/>Specific searcher |
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/89155913.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Flandre-the-Scarlet-Devil's-Sister">Flandre the Scarlet Devil's Sister</a> | Effect Monster | Field presence<br/>Mutual destruction |
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/28071816.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Flandre-the-Diabolic-Scarlet-Wave">Flandre the Diabolic Scarlet Wave</a> | Effect Monster | Follow-up<br/>Field presence<br/>Non-target destruction |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/14700296.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Koakuma-the-Assistant-of-the-Scarlet-Librarian">Koakuma the Assistant of the Scarlet Librarian</a> | Tuner Effect Monster | Extra body<br/>Synchro Material<br/>Recycle |
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19053430.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Remilia-the-Eternal-Young-Scarlet-Moon">Remilia the Eternal Young Scarlet Moon</a> | Fusion Effect Monster | Searcher<br/>Field presence |
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/42042191.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/The-Scarlet-Devil-Sisters">The Scarlet Devil Sisters</a> | Fusion Effect Monster | Floodgate<br/>Destruction<br/>Follow-up |
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/12993025.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Flandre-the-Devil-of-Scarlet-Blood">Flandre the Devil of Scarlet Blood</a> | Fusion Effect Monster | Destruction<br/>Field presence<br/>Non-target removal |
@@ -44,8 +45,10 @@ All members of the archetype are DARK Attribute, and are of varying Types:
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19676015.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Scarlet-Dance">Scarlet Dance</a> | Quick-Play | Fusion Summon<br/>Extra bodies |
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/74085844.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Taboo-%22Four-of-a-Kind%22">Taboo "Four of a Kind"</a> | Quick-Play | Extra bodies |
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/77903043.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Taboo-%22Kagome,-Kagome%22">Taboo "Kagome, Kagome"</a> | Quick-Play | Bouncer<br/>Hand rip<br/>Debuff |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90548405.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Night-Sign-%22Demon-King-Cradle%22">Night Sign "Demon King Cradle"</a> | Quick-Play | Negate<br/>Destruction |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/95897494.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Divine-Spear-%22Spear-the-Gungnir%22">Divine Spear "Spear the Gungnir"</a> | Quick-Play | Destruction<br/>LP damage |
 
-### Trap(s)
+### Trap
 
 | Image | Name | Subcategory | Role/Purpose |
 | --- | --- | --- | --- |
