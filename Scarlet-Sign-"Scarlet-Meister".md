@@ -45,7 +45,7 @@ You can only activate 1 "Scarlet Sign "Scarlet Meister"" per turn.
 </details>
 
 ### Effect search categories
-- Destroy Monster &middot; Destroy Spell/Trap &middot; Negate Effect
+- Negate Effect &middot; Destroy Monster &middot; Destroy Spell/Trap
 
 ## Card script
 <details>
