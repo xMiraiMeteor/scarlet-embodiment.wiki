@@ -56,7 +56,7 @@
 <img width="150" src="https://i.imgur.com/ZNp8Hhx.png">
 <img width="150" src="https://i.imgur.com/6E4HHSX.png">
 <img width="150" src="https://i.imgur.com/rL5YeXn.png">
-<img width="150" src="https://i.imgur.com/6E4HHSX.png">
+<img width="150" src="https://i.imgur.com/nnitrEp.png">
 <img width="150" src="https://i.imgur.com/H4Ypc24.png">
 <img width="150" src="https://i.imgur.com/GORX1Ks.png">
 </details>
