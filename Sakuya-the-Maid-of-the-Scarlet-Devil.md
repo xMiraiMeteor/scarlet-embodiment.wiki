@@ -3,7 +3,7 @@
 <p align="center"><b><u>Sakuya the Maid of the Scarlet Devil</u></b><br/>
 <b>Japanese:</b> スカーレット悪魔のメイド <ruby>咲<rt>さく</rt></ruby><ruby>夜<rt>や</rt></ruby> &middot; <b>Base:</b> スカーレット悪魔のメイド 咲夜 &middot; <b>Kana:</b> スカーレット悪魔のメイド さくや &middot; <b>Rōmaji:</b> Sukāretto Akuma no Meido Sakuya &middot; <b>Translated:</b> Scarlet Devil Maid Sakuya</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140333.png">
-<img width="300" src="https://i.imgur.com/DrMtMTf.png"></p>
+<img width="300" src="https://i.imgur.com/Cm0q7rj.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -21,14 +21,14 @@
 <summary>English</summary>
 
 > 1 Tuner + 1+ non-Tuner DARK monsters<br/>
-When your opponent activates a card or effect while you control a Zombie monster (Quick Effect): You can negate the activation, and if you do, destroy that card. During the Main Phase (Quick Effect): You can banish this card until the End Phase; until the end of this turn, "Scarlet" monsters you control cannot be destroyed by card effects. You can only use each effect of "Sakuya the Maid of the Scarlet Devil" once per turn.
+When your opponent activates a card or effect while you control a Zombie monster (Quick Effect): You can negate the activation, and if you do, destroy that card. During the Main Phase (Quick Effect): You can banish this card until the End Phase; until the end of this turn, "Scarlet" monsters you control cannot be destroyed by your opponent's card effects. You can only use each effect of "Sakuya the Maid of the Scarlet Devil" once per turn.
 
 </details>
 <details>
 <summary>Japanese</summary>
 
 > チューナー＋チューナー以外の闇属性モンスター１体以上<br/>
-このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：自分フィールドにアンデット族モンスターが存在し、相手が魔法・罠・モンスターの効果を発動した時に発動できる。その発動を無効にし破壊する。②：自分・相手のメインフェイズに、フィールドのこのカードをエンドフェイズまで除外して発動できる。ターン終了時まで、自分フィールドの「スカーレット」モンスターは効果では破壊されず。
+このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：自分フィールドにアンデット族モンスターが存在し、相手が魔法・罠・モンスターの効果を発動した時に発動できる。その発動を無効にし破壊する。②：自分・相手のメインフェイズに、フィールドのこのカードをエンドフェイズまで除外して発動できる。ターン終了時まで、自分フィールドの「スカーレット」モンスターは相手の効果では破壊されない。
 
 </details>
 
@@ -47,12 +47,12 @@ When your opponent activates a card or effect while you control a Zombie monster
 <details>
 <summary>Japanese</summary>
 <br/>
-<img width="150" src="https://i.imgur.com/DrMtMTf.png">
-<img width="150" src="https://i.imgur.com/JaIITg6.png">
-<img width="150" src="https://i.imgur.com/C0I6OPK.png">
-<img width="150" src="https://i.imgur.com/DHPQ902.png">
-<img width="150" src="https://i.imgur.com/0jRZ2hF.png">
-<img width="150" src="https://i.imgur.com/Ry1KMmY.png">
+<img width="150" src="https://i.imgur.com/Cm0q7rj.png">
+<img width="150" src="https://i.imgur.com/L5qIYvl.png">
+<img width="150" src="https://i.imgur.com/WwX5xMH.png">
+<img width="150" src="https://i.imgur.com/Eptcj2G.png">
+<img width="150" src="https://i.imgur.com/4D34xfj.png">
+<img width="150" src="https://i.imgur.com/QeXkkSs.png">
 </details>
 
 ### Effect search categories
@@ -129,7 +129,7 @@ function s.indop(e,tp,eg,ep,ev,re,r,rp)
 	local e1=Effect.CreateEffect(c)
 	e1:SetType(EFFECT_TYPE_FIELD)
 	e1:SetCode(EFFECT_INDESTRUCTABLE_EFFECT)
-	e1:SetValue(1)
+	e1:SetValue(aux.indoval)
 	e1:SetTargetRange(LOCATION_MZONE,0)
 	e1:SetTarget(aux.TargetBoolFunction(Card.IsSetCard,0x322))
 	e1:SetReset(RESET_PHASE|PHASE_END)
@@ -226,7 +226,7 @@ function s.indop(e,tp,eg,ep,ev,re,r,rp)
 	local e1=Effect.CreateEffect(c)
 	e1:SetType(EFFECT_TYPE_FIELD)
 	e1:SetCode(EFFECT_INDESTRUCTABLE_EFFECT)
-	e1:SetValue(1)
+	e1:SetValue(aux.indoval)
 	e1:SetTargetRange(LOCATION_MZONE,0)
 	e1:SetTarget(aux.TargetBoolFunction(Card.IsSetCard,0x322))
 	e1:SetReset(RESET_PHASE+PHASE_END)
