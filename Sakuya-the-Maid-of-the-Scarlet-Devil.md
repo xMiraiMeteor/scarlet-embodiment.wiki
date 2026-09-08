@@ -3,7 +3,7 @@
 <p align="center"><b><u>Sakuya the Maid of the Scarlet Devil</u></b><br/>
 <b>Japanese:</b> スカーレット悪魔のメイド <ruby>咲<rt>さく</rt></ruby><ruby>夜<rt>や</rt></ruby> &middot; <b>Base:</b> スカーレット悪魔のメイド 咲夜 &middot; <b>Kana:</b> スカーレット悪魔のメイド さくや &middot; <b>Rōmaji:</b> Sukāretto Akuma no Meido Sakuya &middot; <b>Translated:</b> Scarlet Devil Maid Sakuya</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140333.png">
-<img width="300" src="https://i.imgur.com/Cm0q7rj.png"></p>
+<img width="300" src="https://i.imgur.com/EGjz7ve.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -47,12 +47,12 @@ When your opponent activates a card or effect while you control a Zombie monster
 <details>
 <summary>Japanese</summary>
 <br/>
-<img width="150" src="https://i.imgur.com/Cm0q7rj.png">
-<img width="150" src="https://i.imgur.com/L5qIYvl.png">
-<img width="150" src="https://i.imgur.com/WwX5xMH.png">
-<img width="150" src="https://i.imgur.com/Eptcj2G.png">
-<img width="150" src="https://i.imgur.com/4D34xfj.png">
-<img width="150" src="https://i.imgur.com/QeXkkSs.png">
+<img width="150" src="https://i.imgur.com/EGjz7ve.png">
+<img width="150" src="https://i.imgur.com/44BwiGQ.png">
+<img width="150" src="https://i.imgur.com/f1I7yc3.png">
+<img width="150" src="https://i.imgur.com/RiyvFns.png">
+<img width="150" src="https://i.imgur.com/98HcGxn.png">
+<img width="150" src="https://i.imgur.com/Yx8YTsa.png">
 </details>
 
 ### Effect search categories
