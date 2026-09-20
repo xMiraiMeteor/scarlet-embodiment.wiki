@@ -1,7 +1,7 @@
 ## General Information
 ### Card details
-<p align="center"><b><u>Patchouli the Unmovable Scarlet Librarian</u></b><br/>
-<b>Japanese:</b> <ruby>動<rt>うご</rt></ruby>かないスカーレット<ruby>司書<rt>ししょ</rt></ruby> パチュリー &middot; <b>Base:</b> 動かないスカーレット司書 パチュリー &middot; <b>Kana:</b> うごかないスカーレットししょ パチュリー &middot; <b>Rōmaji:</b> Ugokanai Sukāretto Shisho Pachurī &middot; <b>Translated:</b> Unmovable Scarlet Librarian Patchouli</p>
+<p align="center"><b><u>Patchouli the Unmoving Scarlet Librarian</u></b><br/>
+<b>Japanese:</b> <ruby>動<rt>うご</rt></ruby>かないスカーレット<ruby>司書<rt>ししょ</rt></ruby> パチュリー &middot; <b>Base:</b> 動かないスカーレット司書 パチュリー &middot; <b>Kana:</b> うごかないスカーレットししょ パチュリー &middot; <b>Rōmaji:</b> Ugokanai Sukāretto Shisho Pachurī &middot; <b>Translated:</b> Unmoving Scarlet Librarian Patchouli</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/44386465.png">
 <img width="300" src="https://i.imgur.com/ZxrTpxH.png"></p>
 <table align="center">
@@ -21,7 +21,7 @@
 <summary>English</summary>
 
 > 2 DARK monsters, including a "Scarlet" monster<br/>
-Cannot be destroyed by card effects while it points to a DARK monster. You can target 1 "Scarlet" Spell/Trap in your GY or banishment; shuffle it into the Deck, then you can Special Summon 1 DARK monster from your GY or banishment. You can only use this effect of "Patchouli the Unmovable Scarlet Librarian" once per turn.
+Cannot be destroyed by card effects while it points to a DARK monster. You can target 1 "Scarlet" Spell/Trap in your GY or banishment; shuffle it into the Deck, then you can Special Summon 1 DARK monster from your GY or banishment. You can only use this effect of "Patchouli the Unmoving Scarlet Librarian" once per turn.
 
 </details>
 <details>
@@ -58,7 +58,7 @@ Cannot be destroyed by card effects while it points to a DARK monster. You can t
 <summary>EDOPro</summary>
 
 ```lua
---Patchouli the Unmovable Scarlet Librarian
+--Patchouli the Unmoving Scarlet Librarian
 --動けないスカーレット司書 パチュリー
 local s,id=GetID()
 function s.initial_effect(c)
@@ -134,7 +134,7 @@ end
 <summary>YGOPro/MDPro3</summary>
 
 ```lua
---Patchouli the Unmovable Scarlet Librarian
+--Patchouli the Unmoving Scarlet Librarian
 --動けないスカーレット司書 パチュリー
 local s,id,o=GetID()
 function s.initial_effect(c)
