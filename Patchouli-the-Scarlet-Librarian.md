@@ -3,7 +3,7 @@
 <p align="center"><b><u>Patchouli the Scarlet Librarian</u></b><br/>
 <b>Japanese:</b> スカーレット<ruby>司書<rt>ししょ</rt></ruby> パチュリー &middot; <b>Base:</b> スカーレット司書 パチュリー &middot; <b>Kana:</b> スカーレットししょ パチュリー &middot; <b>Rōmaji:</b> Sukāretto Shisho Pachurī &middot; <b>Translated:</b> Scarlet Librarian Patchouli</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811495.png">
-<img width="300" src="https://i.imgur.com/tiYMoFF.png"></p>
+<img width="300" src="https://i.imgur.com/FcrpykL.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -41,16 +41,19 @@ If this card is Link Summoned: You can add 1 "Scarlet" Spell/Trap from your Deck
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811497.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811498.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811499.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811500.png">
+</details>
 </details>
 
 <details>
 <summary>Japanese</summary>
 <br/>
-<img width="150" src="https://i.imgur.com/tiYMoFF.png">
-<img width="150" src="https://i.imgur.com/u4fYO63.png">
-<img width="150" src="https://i.imgur.com/FUO3vUH.png">
-<img width="150" src="https://i.imgur.com/rt0121c.png">
-<img width="150" src="https://i.imgur.com/yoDQzJz.png">
+<img width="150" src="https://i.imgur.com/FcrpykL.png">
+<img width="150" src="https://i.imgur.com/kzviiwa.png">
+<img width="150" src="https://i.imgur.com/89DG1du.png">
+<img width="150" src="https://i.imgur.com/Tq9rKJf.png">
+<img width="150" src="https://i.imgur.com/fIOU4nz.png">
+<img width="150" src="https://i.imgur.com/ZhLRP5d.png">
 </details>
 
 ### Effect search categories
@@ -250,6 +253,7 @@ end
 - Alternate artwork 1, including the Extended Art variant: [From the game: Touhou Lost Word](https://imgur.com/a/r4pGbE7)
 - Alternate artwork 2: [https://x.com/USUMENO_/status/1736217651679289510](https://x.com/USUMENO_/status/1736217651679289510)
 - Alternate artwork 3: [https://www.pixiv.net/en/artworks/97355369](https://www.pixiv.net/en/artworks/97355369)
+- Alternate artwork 4: [https://www.pixiv.net/en/artworks/149552832](https://www.pixiv.net/en/artworks/149552832)
 
 ### Original version
 <img width="300" src="https://i.imgur.com/uFGk7Z1.png">
