@@ -3,7 +3,7 @@
 <p align="center"><b><u>Divine Spear "Spear the Gungnir"</u></b><br/>
 <b>Japanese:</b> <ruby>神<rt>かみ</rt></ruby><ruby>槍<rt>やり</rt></ruby>「スピア・ザ・グングニル」 &middot; <b>Base:</b> 神槍「スピア・ザ・グングニル」 &middot; <b>Kana:</b> かみやり「スピア・ザ・グングニル」 &middot; <b>Rōmaji:</b> Kami Yari "Supia za Gunguniru" &middot; <b>Translated:</b> Divine Spear "Spear the Gungnir"</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/95897494.png">
-<img width="300" src="https://i.imgur.com/VhRAzTc.png"></p>
+<img width="300" src="https://i.imgur.com/9EYT3hA.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
@@ -39,10 +39,10 @@ If you control "Remilia the Scarlet Devil": Target 1 face-up monster your oppone
 <details>
 <summary>Japanese</summary>
 <br/>
-<img width="150" src="https://i.imgur.com/VhRAzTc.png">
-<img width="150" src="https://i.imgur.com/nqMJ4R0.png">
-<img width="150" src="https://i.imgur.com/JS2GsXq.png">
-<img width="150" src="https://i.imgur.com/no3p4yw.png">
+<img width="150" src="https://i.imgur.com/9EYT3hA.png">
+<img width="150" src="https://i.imgur.com/B8Ljrqi.png">
+<img width="150" src="https://i.imgur.com/8tTiu5E.png">
+<img width="150" src="https://i.imgur.com/2cswpMT.png">
 </details>
 
 ### Effect search categories
