@@ -46,9 +46,9 @@ Cannot be destroyed by card effects while it points to a DARK monster. You can t
 <summary>Japanese</summary>
 <br/>
 <img width="150" src="https://i.imgur.com/ZxrTpxH.png">
-<img width="150" src="https://i.imgur.com/Uksf6nr.png">
-<img width="150" src="https://i.imgur.com/3DdDsm0.png">
-<img width="150" src="https://i.imgur.com/pZg3Pmb.png">
+<img width="150" src="https://i.imgur.com/7qhDAaO.png">
+<img width="150" src="https://i.imgur.com/MatYfRM.png">
+<img width="150" src="https://i.imgur.com/yxKpR0e.png">
 </details>
 
 ### Effect search categories
