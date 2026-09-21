@@ -54,7 +54,7 @@ If this card is Link Summoned: You can add 1 "Scarlet" Spell/Trap from your Deck
 </details>
 
 ### Effect search categories
-- Search &middot; Special Summon
+- Search &middot; Special Summon &middot; Banish
 ## Card script
 <details>
 <summary>EDOPro</summary>
