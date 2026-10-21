@@ -42,6 +42,7 @@ When your opponent activates a card or effect while you control a Zombie monster
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140336.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140337.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140338.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/90140339.png">
 </details>
 
 <details>
@@ -53,6 +54,7 @@ When your opponent activates a card or effect while you control a Zombie monster
 <img width="150" src="https://i.imgur.com/RiyvFns.png">
 <img width="150" src="https://i.imgur.com/98HcGxn.png">
 <img width="150" src="https://i.imgur.com/Yx8YTsa.png">
+<img width="150" src="https://i.imgur.com/Ee3s2hf.png">
 </details>
 
 ### Effect search categories
@@ -139,7 +141,7 @@ end
 
 </details>
 <details>
-<summary>YGOPro/MDPro3</summary>
+<summary>YGOPro/MDPro4</summary>
 
 ```lua
 --Sakuya the Maid of the Scarlet Devil
