@@ -3,7 +3,7 @@
 <p align="center"><b><u>Flandre the Devil of Scarlet Blood</u></b><br/>
 <b>Japanese:</b> スカーレット<ruby>血<rt>けつ</rt></ruby><ruby>液<rt>えき</rt></ruby>の<ruby>悪<rt>あく</rt></ruby><ruby>魔<rt>ま</rt></ruby> フランドール &middot; <b>Base:</b> スカーレット血液の悪魔 フランドール &middot; <b>Kana:</b> スカーレットけつえきのあくま フランドール &middot; <b>Rōmaji:</b> Sukāretto Ketsueki no Akuma Furandōru &middot; <b>Translated:</b> Scarlet Blood Devil Flandre</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/12993025.png">
-<img width="300" src="https://i.imgur.com/ha9oFZo.png"></p>
+<img width="300" src="https://i.imgur.com/5vvMMfo.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Monster_Card">Monster</a></td></tr>
@@ -21,14 +21,14 @@
 <summary>English</summary>
 
 > "Flandre the Scarlet Devil's Sister" + 1 DARK Fusion or Synchro Monster<br/>
-Must be Fusion Summoned. This card's name becomes "Flandre the Scarlet Devil's Sister" while on the field or in the GY. You can only use each of the following effects of "Flandre the Devil of Scarlet Blood" once per turn. If this card is Special Summoned: You can destroy all cards your opponent controls. (Quick Effect): You can banish 1 DARK Fusion, Synchro, Xyz, or Link Monster from your GY; make your opponent banish 1 monster from their field face-down.
+Must be Fusion Summoned. This card's name becomes "Flandre the Scarlet Devil's Sister" while on the field. You can only use each of the following effects of "Flandre the Devil of Scarlet Blood" once per turn. If this card is Special Summoned: You can destroy all cards your opponent controls. (Quick Effect): You can banish 1 DARK Fusion, Synchro, Xyz, or Link Monster from your GY; make your opponent banish 1 monster from their field face-down.
 
 </details>
 <details>
 <summary>Japanese</summary>
 
 > 「スカーレット悪魔の{妹|いもうと} フランドール」 + 闇属性融合・Ｓモンスター<br/>
-このカードは融合召喚でしか特殊召喚できない。このカード名の②③の効果は１ターンに１度しか使用できない。①：このカードのカード名は、フィールド・墓地に存在する限り「スカーレット悪魔の{妹|いもうと}フランドール」として扱う。②：このカードが特殊召喚した場合に発動できる。相手フィールドのカードを全て破壊する。③：自分・相手ターンに、墓地から闇属性融合・Ｓ・Ｘ・Ｌモンスター１枚を除外して発動できる。相手は自身のフィールドから１枚のモンスターを裏側で除外しなければならない。
+このカードは融合召喚でしか特殊召喚できない。このカード名の②③の効果は１ターンに１度しか使用できない。①：このカードはモンスターゾーンに存在する限り、カード名を「スカーレット悪魔の妹 フランドール」として扱う。②：このカードが特殊召喚した場合に発動できる。相手フィールドのカードを全て破壊する。③：自分・相手ターンに、墓地から闇属性融合・Ｓ・Ｘ・Ｌモンスター１枚を除外して発動できる。相手は自身のフィールドから１枚のモンスターを裏側で除外しなければならない。
 
 </details>
 
@@ -44,9 +44,9 @@ Must be Fusion Summoned. This card's name becomes "Flandre the Scarlet Devil's S
 <details>
 <summary>Japanese</summary>
 <br/>
-<img width="150" src="https://i.imgur.com/ha9oFZo.png">
-<img width="150" src="https://i.imgur.com/UeOlN5W.png">
-<img width="150" src="https://i.imgur.com/DvNwhvW.png">
+<img width="150" src="https://i.imgur.com/5vvMMfo.png">
+<img width="150" src="https://i.imgur.com/0t8t6k2.png">
+<img width="150" src="https://i.imgur.com/uYc9e2K.png">
 </details>
 
 ### Effect search categories
@@ -75,7 +75,7 @@ function s.initial_effect(c)
 	e2:SetType(EFFECT_TYPE_SINGLE)
 	e2:SetProperty(EFFECT_FLAG_SINGLE_RANGE)
 	e2:SetCode(EFFECT_CHANGE_CODE)
-	e2:SetRange(LOCATION_MZONE|LOCATION_GRAVE)
+	e2:SetRange(LOCATION_MZONE)
 	e2:SetValue(89155913)
 	c:RegisterEffect(e2)
     --Destroy all cards your opponent controls
@@ -147,7 +147,7 @@ end
 
 </details>
 <details>
-<summary>YGOPro/MDPro3</summary>
+<summary>YGOPro/MDPro4</summary>
 
 ```lua
 --Flandre the Devil of Scarlet Blood
@@ -166,7 +166,7 @@ function s.initial_effect(c)
 	e1:SetValue(aux.fuslimit)
 	c:RegisterEffect(e1)
 	--This card's name becomes "Flandre the Scarlet Devil's Sister" while on the field or in the GY
-	aux.EnableChangeCode(c,89155913,LOCATION_MZONE+LOCATION_GRAVE)
+	aux.EnableChangeCode(c,89155913,LOCATION_MZONE)
 	--Destroy all cards your opponent controls
 	local e3=Effect.CreateEffect(c)
 	e3:SetDescription(aux.Stringid(id,0))
