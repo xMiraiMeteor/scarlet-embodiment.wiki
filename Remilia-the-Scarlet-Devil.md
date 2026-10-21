@@ -43,6 +43,8 @@
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091150.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091151.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091152.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091153.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/11091154.png">
 </details>
 
 <details>
@@ -57,6 +59,8 @@
 <img width="150" src="https://i.imgur.com/gpa1xqb.png">
 <img width="150" src="https://i.imgur.com/0vWha3U.png">
 <img width="150" src="https://i.imgur.com/fUotLDn.png">
+<img width="150" src="https://i.imgur.com/awvkDOX.png">
+<img width="150" src="https://i.imgur.com/MfqTIDK.png">
 </details>
 
 ### Effect search categories
@@ -154,7 +158,7 @@ end
 
 </details>
 <details>
-<summary>YGOPro/MDPro3</summary>
+<summary>YGOPro/MDPro4</summary>
 
 ```lua
 --Remilia the Scarlet Devil
