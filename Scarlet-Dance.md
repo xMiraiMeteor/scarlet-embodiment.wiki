@@ -3,7 +3,7 @@
 <p align="center"><b><u>Scarlet Dance</u></b><br/>
 <b>Japanese:</b> スカーレットダーンス &middot; <b>Rōmaji:</b> Sukāretto Dānsu &middot; <b>Translated:</b> Scarlet Dance</p>
 <p align="center"><img width="300" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19676015.png">
-<img width="300" src="https://i.imgur.com/jGiqbdq.png"></p>
+<img width="300" src="https://i.imgur.com/GgcQo0M.png"></p>
 <table align="center">
 <tbody>
 <tr><th align="left"><a href="https://yugipedia.com/wiki/Card_type">Card type</a></th><td><a href="https://yugipedia.com/wiki/Spell_Card">Spell</a> <img src="https://ms.yugipedia.com//0/09/SPELL.svg" width="28"></td></tr>
@@ -17,13 +17,13 @@
 <details open>
 <summary>English</summary>
 
-> Fusion Summon 1 DARK Fusion Monster from your Extra Deck, using monsters from your hand or field. If Summoning a "Scarlet" Fusion Monster this way, you can also banish monsters from your GY as material. During your Main Phase: You can banish this card from your GY, then target up to 2 "Scarlet" monsters in your GY and/or banishment; Special Summon them in Defense Position, but their effects are negated. You can only use each effect of "Scarlet Dance" once per turn.
+> Fusion Summon 1 DARK Fusion Monster from your Extra Deck, using monsters from your hand or field. If Summoning a "Scarlet" Fusion Monster this way, you can also banish monsters from your GY as material. During your Main Phase: You can banish this card from your GY, then target up to 2 "Scarlet" monsters in your GY and/or banishment; Special Summon them in Defense Position, but their effects are negated. You can only use 1 "Scarlet Dance" effect per turn, and only once that turn.
 
 </details>
 <details>
 <summary>Japanese</summary>
 
-> このカード名の①②の効果はそれぞれ１ターンに１度しか使用できない。①：自分の手札・フィールドのモンスターを融合素材とし、闇属性の融合モンスター１体を融合召喚する。「スカーレット」融合モンスターを融合召喚する場合、自分の墓地のモンスターを除外して融合素材とする事もできる。②：自分メインフェイズに墓地のこのカードを除外し、自分の墓地・除外状態の「スカーレット」モンスターを２体まで対象として発動できる。そのモンスターを効果を無効にして特殊召喚する。
+> このカード名の①②の効果は１ターンに１度、いずれか１つしか使用できない。①：自分の手札・フィールドのモンスターを融合素材とし、闇属性の融合モンスター１体を融合召喚する。「スカーレット」融合モンスターを融合召喚する場合、自分の墓地のモンスターを除外して融合素材とする事もできる。②：自分メインフェイズに墓地のこのカードを除外し、自分の墓地・除外状態の「スカーレット」モンスターを２体まで対象として発動できる。そのモンスターを効果を無効にして特殊召喚する。
 
 </details>
 
@@ -57,7 +57,7 @@ function s.initial_effect(c)
 	e2:SetProperty(EFFECT_FLAG_CARD_TARGET)
 	e2:SetType(EFFECT_TYPE_IGNITION)
 	e2:SetRange(LOCATION_GRAVE)
-	e2:SetCountLimit(1,{id,1})
+	e2:SetCountLimit(1,id)
 	e2:SetCost(Cost.SelfBanish)
 	e2:SetTarget(s.sptg)
 	e2:SetOperation(s.spop)
@@ -131,7 +131,7 @@ end
 
 </details>
 <details>
-<summary>YGOPro/MDPro3</summary>
+<summary>YGOPro/MDPro4</summary>
 
 ```lua
 --Scarlet Dance
@@ -155,7 +155,7 @@ function s.initial_effect(c)
 	e2:SetProperty(EFFECT_FLAG_CARD_TARGET)
 	e2:SetType(EFFECT_TYPE_IGNITION)
 	e2:SetRange(LOCATION_GRAVE)
-	e2:SetCountLimit(1,id+o)
+	e2:SetCountLimit(1,id)
 	e2:SetCost(aux.bfgcost)
 	e2:SetTarget(s.sptg)
 	e2:SetOperation(s.spop)
