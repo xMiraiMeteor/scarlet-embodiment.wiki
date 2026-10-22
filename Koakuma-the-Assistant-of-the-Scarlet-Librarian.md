@@ -125,8 +125,7 @@ end
 function s.setfilter(c,e,tp)
     --"Scarlet" Quick-Play Spell
     return c:IsFaceup() and c:IsSetCard(0x322) and c:IsQuickPlaySpell() and c:IsSSetable()
-end
-function s.settg(e,tp,eg,ep,ev,re,r,rp,chk,chkc)
+endfunction s.settg(e,tp,eg,ep,ev,re,r,rp,chk,chkc)
     local c=e:GetHandler()
     if chkc then return chkc:IsLocation(LOCATION_GRAVE|LOCATION_REMOVED) and chkc:IsControler(tp) and s.setfilter(chkc,e,tp) end
     if chk==0 then return c:IsAbleToDeck() and Duel.GetLocationCount(tp,LOCATION_SZONE)>0
@@ -148,7 +147,7 @@ end
 
 </details>
 <details>
-<summary>YGOPro/MDPro3</summary>
+<summary>YGOPro/MDPro4</summary>
 
 ```lua
 --Koakuma the Assistant of the Scarlet Librarian
