@@ -259,6 +259,7 @@ end
 - Alternate artwork 4, including the Extended Art variant: [From the game: Touhou Lost Word](https://imgur.com/a/r4pGbE7)
 - Alternate artwork 5: [https://danbooru.donmai.us/posts/7027498](https://danbooru.donmai.us/posts/7027498)
 - Alternate artwork 6: [https://danbooru.donmai.us/posts/9860368](https://danbooru.donmai.us/posts/9860368)
+- Alternate artwork 7, including the Extended Art variant: [From: Touhou Gensou Eclipse](https://danbooru.donmai.us/posts/12146008)
 
 ### Original version
 <img width="300" src="https://i.imgur.com/WLVBMXL.png">
