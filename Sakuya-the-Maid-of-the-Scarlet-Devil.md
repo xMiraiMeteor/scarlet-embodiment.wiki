@@ -244,6 +244,7 @@ end
 - Alternate artwork 1, including the Extended Art variant: [From: Touhou Gensou Eclipse](https://danbooru.donmai.us/posts/10140228)
 - Alternate artwork 2, including the Extended Art variant: [From: Touhou Gensou Eclipse](https://danbooru.donmai.us/posts/10140257)
 - Alternate artwork 3: [https://www.pixiv.net/en/artworks/105287025](https://www.pixiv.net/en/artworks/105287025)
+- Alternate artwork 3: [https://www.pixiv.net/en/artworks/150033282](https://www.pixiv.net/en/artworks/150033282)
 
 ### Original version
 <img width="300" src="https://i.imgur.com/1yFFwK2.png">
