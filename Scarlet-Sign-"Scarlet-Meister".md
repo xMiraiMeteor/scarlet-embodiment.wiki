@@ -135,7 +135,7 @@ end
 
 </details>
 <details>
-<summary>YGOPro/MDPro3</summary>
+<summary>YGOPro/MDPro4</summary>
 
 ```lua
 --Scarlet Sign "Scarlet Meister"
