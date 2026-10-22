@@ -38,6 +38,8 @@
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871954.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871955.png">
 <img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871956.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871957.png">
+<img width="150" src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/0b5578222d9e95c52d3d386721f18e53e562ee6f/pics/87871958.png">
 </details>
 
 <details>
@@ -47,6 +49,8 @@
 <img width="150" src="https://i.imgur.com/R3RmPLk.png">
 <img width="150" src="https://i.imgur.com/3V1djuI.png">
 <img width="150" src="https://i.imgur.com/d3ZBXo0.png">
+<img width="150" src="https://i.imgur.com/AB6wQUd.png">
+<img width="150" src="https://i.imgur.com/TuDxZAR.png">
 </details>
 
 ### Effect search categories
@@ -127,7 +131,7 @@ end
 
 </details>
 <details>
-<summary>YGOPro/MDPro3</summary>
+<summary>YGOPro/MDPro4</summary>
 
 ```lua
 --Hong Meiling the Scarlet Gatekeeper
@@ -204,6 +208,7 @@ end
 - Alternate artwork 1, including the Extended Art variant: [From the game: Touhou Lost Word](https://imgur.com/a/r4pGbE7)
 - Alternate artwork 2: [https://x.com/USUMENO_/status/1735932777378512943](https://x.com/USUMENO_/status/1735932777378512943)
 - Alternate artwork 3: [https://www.pixiv.net/en/artworks/97355369](https://www.pixiv.net/en/artworks/97355369)
+- Alternate artwork 4, including the Extended Art variant: [From the game: Touhou Arcadia Record](https://danbooru.donmai.us/posts/11407261)
 
 ### Original version
 <img width="300" src="https://i.imgur.com/7XbZnmX.png">
