@@ -8,15 +8,15 @@ The archetype currently contains:
 - 1 Trap Card
 - 3 Fusion Monsters
 - 1 Synchro Monster
-- 3 Link Monsters
-- And a measly Token(s)
+- 4 Link Monsters
 
-All members of the archetype are DARK Attribute, and are of varying Types:
+All members of the archetype are DARK Attribute (with the sole exception of [Cirno the Ice Spirit of the Scarlet Lake](https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Cirno-the-Ice-Spirit-of-the-Scarlet-Lake)), and are of varying Types:
 
 - Warrior
 - Fiend
 - Spellcaster
 - Zombie
+- Fairy
 
 ### Monsters
 | Image | Name | Card Type/Subtype | Role/Purpose |
@@ -34,6 +34,7 @@ All members of the archetype are DARK Attribute, and are of varying Types:
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/47811495.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Patchouli-the-Scarlet-Librarian">Patchouli the Scarlet Librarian</a> | Link Effect Monster | Omni-starter<br/>Searcher<br/>Extra body |
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/44386465.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Patchouli-the-Unmoving-Scarlet-Librarian">Patchouli the Unmoving Scarlet Librarian</a> | Link Effect Monster | Recursion<br/>Extra body |
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/30773363.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Sakuya-the-Scarlet-Maid">Sakuya the Scarlet Maid</a> | Link Effect Monster | Combo starter<br/>Negate |
+| <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/19099299.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Cirno-the-Ice-Spirit-of-the-Scarlet-Lake">Cirno the Ice Spirit of the Scarlet Lake</a> | Link Effect Monster | Bridge<br/>Support |
 
 ### Spells
 
@@ -55,4 +56,4 @@ All members of the archetype are DARK Attribute, and are of varying Types:
 | <img src="https://raw.githubusercontent.com/xMiraiMeteor/scarlet-embodiment/refs/heads/main/pics/53930930.png" width="150"> | <a href="https://github.com/xMiraiMeteor/scarlet-embodiment/wiki/Embodiment-of-Scarlet-Devil">Embodiment of Scarlet Devil</a> | Continuous | Disruption<br/>Board builder<br/>Self-destruction |
 
 ## Playing style
-This archetype focuses on Summoning key monsters for field presence, like "Remilia the Scarlet Devil" and "Flandre the Scarlet Devil's Sister", along with Setting their associated Quick-Play Spell Cards that resembles their in-lore Spell Cards. The gameplay also focuses on the GY and banishment, making it viable with other archetypes like Orcust. The archetype can be inserted into almost any DARK decks, since the only locks you get here is the" only Special Summon DARK restriction".
+This archetype focuses on Summoning key monsters for field presence, like "Remilia the Scarlet Devil" and "Flandre the Scarlet Devil's Sister", along with Setting their associated Quick-Play Spell Cards that resembles their in-lore Spell Cards. The gameplay also focuses on the GY and banishment, making it viable with other archetypes like Orcust or Mitsurugi. The archetype can be inserted into almost any DARK decks, since the only locks you get here is for DARK monsters. "Cirno the Ice Fairy of the Scarlet Lake" is the only WATER Attribute of the archetype, and it's one of the ways to bridge into the "Scarlet" archetype.
