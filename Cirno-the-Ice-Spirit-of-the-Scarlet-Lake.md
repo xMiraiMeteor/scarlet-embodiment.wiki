@@ -54,7 +54,7 @@ You cannot Summon/Set monsters to a zone(s) this card points to. Monsters this c
 <img width="150" src="https://i.imgur.com/5iMAtZJ.png">
 <img width="150" src="https://i.imgur.com/FzKNn5r.png">
 <img width="150" src="https://i.imgur.com/lYAQUVL.png">
-<img width="150" src="https://i.imgur.com/nGZ2L3d.png">
+<img width="150" src="https://i.imgur.com/CY5PM5K.png">
 </details>
 
 ### Effect search categories
